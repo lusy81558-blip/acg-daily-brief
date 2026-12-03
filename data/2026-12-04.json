@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-03T21:56:48.018Z",
+  "timezone": "Asia/Shanghai",
+  "sections": [
+    {
+      "key": "game",
+      "label": "游戏",
+      "en": "GAMES",
+      "items": [
+        {
+          "title": "「BIOHAZARD requiem」「紅の砂漠」がGRAND AWARDなど3部門で受賞。「PlayStation Partner Awards 2026 Japan Asia」受賞タイトルを発表",
+          "link": "https://www.4gamer.net/games/917/G091774/20261203040/",
+          "source": "4Gamer.net",
+          "sourceId": "4gamer",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-03T10:58:46.000Z",
+          "image": "https://www.4gamer.net/games/917/G091774/20261203040/SS/001.jpg"
+        },
+        {
+          "title": "Alien Trilogy: Definitive Edition announced for PS5, Xbox Series, Switch 2, PS4, Xbox One, Switch, and PC",
+          "link": "https://www.gematsu.com/2026/12/alien-trilogy-definitive-edition-announced-for-ps5-xbox-series-switch-2-ps4-xbox-one-switch-and-pc",
+          "source": "Gematsu",
+          "sourceId": "gematsu",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-03T20:16:28.000Z",
+          "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Alien-Trilogy-Ann_12-03-26.jpg"
+        },
+        {
+          "title": "ドラゴンの進化やルート分岐を楽しめる「パンツァードラグーン ツヴァイ：リメイク」，2027年1月21日に発売決定。最新トレイラーも公開",
+          "link": "https://www.4gamer.net/games/948/G094852/20261202050/",
+          "source": "4Gamer.net",
+          "sourceId": "4gamer",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-02T11:34:57.000Z",
+          "image": ""
+        },
+        {
+          "title": "「GUILTY GEAR ‐STRIVE‐」，次のゲストキャラクターを12月11日の「The Game Awards 2026」で発表予定",
+          "link": "https://www.4gamer.net/games/527/G052700/20261204003/",
+          "source": "4Gamer.net",
+          "sourceId": "4gamer",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-03T16:55:17.000Z",
+          "image": ""
+        },
+        {
+          "title": "Acacia, Good Smile Company Reveals Magical Girl Taboo Village Game's April 27 Release on Steam",
+          "link": "https://www.animenewsnetwork.com/news/2026-12-03/acacia-good-smile-company-reveals-magical-girl-taboo-village-game-april-27-release-on-steam/.244388",
+          "source": "Anime News Network",
+          "sourceId": "ann",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-03T14:15:00.000Z",
+          "image": ""
+        }
+      ],
+      "image": "https://www.4gamer.net/games/917/G091774/20261203040/SS/001.jpg"
+    },
+    {
+      "key": "anime",
+      "label": "动画",
+      "en": "ANIME",
+      "items": [
+        {
+          "title": "TVアニメ『忘却バッテリー』第2期、2027年4月テレ東系ほかにて放送決定！ティザーPVを公開！",
+          "link": "https://www.lisani.jp/0000323518/",
+          "source": "リスアニ！",
+          "sourceId": "lisani",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-03T12:00:30.000Z",
+          "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612031800-yh-009.png"
+        },
+        {
+          "title": "「高度に発達した医学は魔法と区別がつかない」TVアニメ化&27年7月放送！山下大輝、早瀬雪未がキャストに",
+          "link": "https://animeanime.jp/article/2026/12/03/105313.html",
+          "source": "アニメ！アニメ！",
+          "sourceId": "animeanime",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-03T03:26:35.000Z",
+          "image": "https://animeanime.jp/imgs/ogp_f/963205.jpg"
+        },
+        {
+          "title": "『ワンピース』再アニメ化シリーズ『THE ONE PIECE』が2027年2月4日からNetflixで配信決定。追加キャスト発表で、ゾロ、ナミ、ウソップ、サンジら麦わらの一味はTVアニメと同じキャストが続投決定",
+          "link": "https://news.denfaminicogamer.jp/news/261203a",
+          "source": "電ファミニコゲーマー",
+          "sourceId": "denfami",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-02T22:11:22.000Z",
+          "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/HYiuCurbEAAUC6O-819x1024.jpg"
+        },
+        {
+          "title": "米津玄師「IRIS OUT」が4世代で首位、M!LK「好きすぎて滅！」も躍進――アニメ主題歌も存在感を放った2026年の世代別カラオケを振り返る",
+          "link": "https://animeanime.jp/article/2026/12/03/105316.html",
+          "source": "アニメ！アニメ！",
+          "sourceId": "animeanime",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-03T03:30:03.000Z",
+          "image": ""
+        },
+        {
+          "title": "劇場版「名探偵コナン ふたりの名探偵」特報解禁 コナンが始まりの遊園地へ（動画あり）",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBfZk85YnpCQ3U3V1lxV3RwS2psbFpOR1RMU3VqVkoyMWl5YTZQU2s0cWxObExrcEo2d3NfcDAyTVlxZWtGejdtZjZ6Y2I?oc=5",
+          "source": "Google News コミックナタリー",
+          "sourceId": "gnews-natalie-comic",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-03T15:24:00.000Z",
+          "image": ""
+        }
+      ],
+      "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612031800-yh-009.png"
+    },
+    {
+      "key": "manga",
+      "label": "漫画",
+      "en": "MANGA",
+      "items": [
+        {
+          "title": "『恐怖新聞』や『空手バカ一代』などで知られるマンガ家・つのだじろう氏が90歳で死去。弟の歌手・つのだ☆ひろさんが発表",
+          "link": "https://news.denfaminicogamer.jp/news/261203n",
+          "source": "電ファミニコゲーマー",
+          "sourceId": "denfami",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-03T02:26:19.000Z",
+          "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/69c612046e89547861f26073.jpg"
+        },
+        {
+          "title": "少年ジャンプ＋、アニメ化＆劇場公開される読切マンガ3作品が決定 「キスしたい男」など",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pai1jd0JrME9rM0htXzFpTnNEblFKRzBkY0hlNUJLZktzcUl5aExIanc5RlNxOEY1WDlNYlhCV2dCamF5NWJtUUQyRQ?oc=5",
+          "source": "Google News コミックナタリー",
+          "sourceId": "gnews-natalie-comic",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-03T15:00:00.000Z",
+          "image": ""
+        },
+        {
+          "title": "Votoms Manga Artist Minoru Nonaka Dies at 69",
+          "link": "https://www.animenewsnetwork.com/news/2026-12-02/votoms-manga-artist-minoru-nonaka-dies-at-69/.244349",
+          "source": "Anime News Network",
+          "sourceId": "ann",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-03T03:34:57.000Z",
+          "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFU/cms/news.10/244349/votoms.jpg"
+        },
+        {
+          "title": "Manga Creator Jirō Tsunoda Dies at 90",
+          "link": "https://www.animenewsnetwork.com/news/2026-12-02/manga-creator-jiro-tsunoda-dies-at-90/.244423",
+          "source": "Anime News Network",
+          "sourceId": "ann",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-03T02:04:37.000Z",
+          "image": ""
+        },
+        {
+          "title": "「M-1グランプリ2026」ファイナリスト決定 空前メテオ、しんみ、ダンビラムーチョ、アインシュタインら",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9VMThYT05EdkZObmhmbzBKLVprYTc3SGk4cWw1RHMxbEU4M3paUU54eC1PS19vMXYzRWZhM0lBZVlscVZMX0lYR2NYLXZtUQ?oc=5",
+          "source": "Google News コミックナタリー",
+          "sourceId": "gnews-natalie-comic",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-03T12:41:00.000Z",
+          "image": ""
+        }
+      ],
+      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/69c612046e89547861f26073.jpg"
+    },
+    {
+      "key": "movie",
+      "label": "电影",
+      "en": "MOVIES",
+      "items": [
+        {
+          "title": "リメイク最新作「宇宙戦艦ヤマト 完結編ゼロ 無限航路」制作決定、資料映す特報公開（動画あり）",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByUmV0RlRURTdrMjhhRk12akc2WjlDWEh2SFhjeldJLVZveVp6Q0NFQ3N3RXNlQVE5U0tGZGZHQWN3Sm80NlhUZWpiWkE?oc=5",
+          "source": "Google News コミックナタリー",
+          "sourceId": "gnews-natalie-comic",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-03T13:00:00.000Z",
+          "image": ""
+        },
+        {
+          "title": "『水の都のネロ』日本版予告＆ポスター公開 不吉な黒猫とバイオリニストの少女が心を通わす",
+          "link": "https://realsound.jp/movie/2026/12/post-2603428.html",
+          "source": "Real Sound 映画部",
+          "sourceId": "realsound-movie",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-03T21:00:07.000Z",
+          "image": "https://realsound.jp/wp-content/uploads/2026/12/20261204-nero-01.jpg"
+        },
+        {
+          "title": "ハン・ヒョジュ×コンミョンが贈る、極上の“ヒーリングロマンス”！好奇心が刺激される予告編第一弾解禁！",
+          "link": "https://www.cinemacafe.net/article/2026/12/03/114651.html",
+          "source": "シネマカフェ",
+          "sourceId": "cinemacafe",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-03T09:13:14.000Z",
+          "image": ""
+        },
+        {
+          "title": "土屋太鳳、“波乱をもたらす新キャスト”に！ 杉咲花主演「アンメット」続編、1月4日“15分拡大”スタート",
+          "link": "https://www.cinemacafe.net/article/2026/12/03/114627.html",
+          "source": "シネマカフェ",
+          "sourceId": "cinemacafe",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-02T22:00:04.000Z",
+          "image": ""
+        },
+        {
+          "title": "「変身」で知られる小説家フランツ・カフカの伝記映画『カフカ』の本ビジュアルと本編映像が解禁。ビジュアルには、万華鏡のように分身した5人のカフカが",
+          "link": "https://news.denfaminicogamer.jp/news/261203q",
+          "source": "電ファミニコゲーマー",
+          "sourceId": "denfami",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-03T05:00:05.000Z",
+          "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/7da1ccb2e07e1881880fa6720af4dd08-724x1024.jpg"
+        }
+      ],
+      "image": "https://realsound.jp/wp-content/uploads/2026/12/20261204-nero-01.jpg"
+    },
+    {
+      "key": "music",
+      "label": "音乐",
+      "en": "MUSIC",
+      "items": [
+        {
+          "title": "Billboard JAPAN、2026年年間チャート発表 米津玄師「IRIS OUT」が総合ソングチャート1位に",
+          "link": "https://realsound.jp/2026/12/post-2602726.html",
+          "source": "Real Sound 音楽",
+          "sourceId": "realsound-music",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-03T19:00:22.000Z",
+          "image": ""
+        },
+        {
+          "title": "muque、Eveを迎えたコラボ楽曲「ラブプロモーション(feat. Eve)」がTVアニメ『マリッジトキシン』第２期オープニング主題歌に決定！メインPVにて曲の一部が公開！",
+          "link": "https://www.lisani.jp/0000323478/",
+          "source": "リスアニ！",
+          "sourceId": "lisani",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-03T04:00:15.000Z",
+          "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612021800-yh-016.jpg"
+        },
+        {
+          "title": "BREIMEN、新曲「G・U・M」がTVアニメ『異世界道楽に飽きたら』OPテーマに決定！2027年1月13日に配信リリース！",
+          "link": "https://www.lisani.jp/0000323492/",
+          "source": "リスアニ！",
+          "sourceId": "lisani",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-03T10:00:47.000Z",
+          "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612031800-yh-004.jpg"
+        },
+        {
+          "title": "Billboard Japan Announces 2026 Year-End Charts, Kenshi Yonezu, BTS, Mrs. GREEN APPLE and More Claim No. 1",
+          "link": "https://www.billboard.com/music/chart-beat/japan-2026-year-end-charts-kenshi-yonezu-bts-mrs-green-apple-1236394193/",
+          "source": "Billboard",
+          "sourceId": "billboard-us",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-03T19:21:12.000Z",
+          "image": "https://www.billboard.com/wp-content/uploads/2026/12/BTS-Photo-PCBIGHIT-MUSIC.jpg?w=300"
+        },
+        {
+          "title": "Michelle Zauner Announces 2027 Book Tour for New Memoir",
+          "link": "https://pitchfork.com/story/michelle-zauner-announces-2027-book-tour-for-new-memoir/",
+          "source": "Pitchfork",
+          "sourceId": "pitchfork",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-03T19:34:05.000Z",
+          "image": "https://media.pitchfork.com/photos/6b11c386534d653c69fef4d2/master/pass/GettyImages-2283786684.jpg"
+        }
+      ],
+      "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612021800-yh-016.jpg"
+    }
+  ],
+  "birthdays": [
+    {
+      "name": "めぐみん",
+      "work": "この素晴らしい世界に祝福を！",
+      "favourites": 16681
+    },
+    {
+      "name": "惣流・アスカ・ラングレー",
+      "work": "新世紀エヴァンゲリオン",
+      "favourites": 14643
+    },
+    {
+      "name": "アモ・エンプール",
+      "work": "ガチアクタ",
+      "favourites": 1373
+    }
+  ],
+  "stats": {
+    "sources": 37,
+    "sourcesOk": 31,
+    "fetched": 1428,
+    "accepted": 962,
+    "filtered": 466,
+    "heroImages": 5
+  }
+}
