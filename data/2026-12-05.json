@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T04:01:21.801Z",
+  "timezone": "Asia/Shanghai",
+  "sections": [
+    {
+      "key": "game",
+      "label": "游戏",
+      "en": "GAMES",
+      "items": [
+        {
+          "title": "PSの年間アワード「PlayStation Partner Awards 2026」受賞作発表。『バイオハザード レクイエム』『紅の砂漠』が揃って3冠",
+          "link": "https://automaton-media.com/articles/reportjp/20261203-482440/",
+          "source": "AUTOMATON",
+          "sourceId": "automaton",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-03T10:58:31.000Z",
+          "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482440-header.jpg"
+        },
+        {
+          "title": "Doom Breaker roguelike action game announced for PS5, Xbox Series, Switch 2, and PC",
+          "link": "https://www.gematsu.com/2026/12/doom-breaker-roguelike-action-game-announced-for-ps5-xbox-series-switch-2-and-pc",
+          "source": "Gematsu",
+          "sourceId": "gematsu",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-04T06:42:06.000Z",
+          "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Doom-Breaker-Game_12-04-26.jpg"
+        },
+        {
+          "title": "クトゥルフ神話の怪異に最大4人で挑む。協力ゲーム「アーカムホラー ザ・カードゲーム」，公式デジタル版をSteamで2027年発売決定",
+          "link": "https://www.4gamer.net/games/064/G106421/20261205007/",
+          "source": "4Gamer.net",
+          "sourceId": "4gamer",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-05T03:57:35.000Z",
+          "image": "https://www.4gamer.net/games/064/G106421/20261205007/SS/006.jpg"
+        },
+        {
+          "title": "Appleが2026年のApp Store Awardsの受賞作を発表、iPhoneベストゲームは「BALL x PIT」でiPadベストゲームは「アークナイツ：エンドフィールド」",
+          "link": "https://gigazine.net/news/20261204-apple-2026-app-store-awards/",
+          "source": "GIGAZINE",
+          "sourceId": "gigazine",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-04T06:33:00.000Z",
+          "image": ""
+        },
+        {
+          "title": "人気刑務所運営シム続編『Prison Architect 2』“再発表”、2027年春リリースへ。三度の延期＆予約返金も乗り越え、いよいよ登場",
+          "link": "https://automaton-media.com/articles/newsjp/20261204-482592/",
+          "source": "AUTOMATON",
+          "sourceId": "automaton",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-04T00:39:20.000Z",
+          "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261204-482592-header.jpg"
+        }
+      ],
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482440-header.jpg"
+    },
+    {
+      "key": "anime",
+      "label": "动画",
+      "en": "ANIME",
+      "items": [
+        {
+          "title": "「宇宙戦艦ヤマト 完結編ゼロ 無限航路」制作決定！ サテライト制作、総監督は福井晴敏などスタッフ情報も明らかに",
+          "link": "https://animeanime.jp/article/2026/12/03/105330.html",
+          "source": "アニメ！アニメ！",
+          "sourceId": "animeanime",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-03T13:00:03.000Z",
+          "image": "https://animeanime.jp/imgs/ogp_f/963285.png"
+        },
+        {
+          "title": "「タコピーの原罪」タイザン5の読切など3作品をアニメ化！「ジャンプ＋SHORTS」27年に劇場公開",
+          "link": "https://animeanime.jp/article/2026/12/04/105344.html",
+          "source": "アニメ！アニメ！",
+          "sourceId": "animeanime",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-04T07:45:03.000Z",
+          "image": ""
+        },
+        {
+          "title": "TVアニメ『忘却バッテリー』第2期、2027年4月テレ東系ほかにて放送決定！ティザーPVを公開！",
+          "link": "https://www.lisani.jp/0000323518/",
+          "source": "リスアニ！",
+          "sourceId": "lisani",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-03T12:00:30.000Z",
+          "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612031800-yh-009.png"
+        },
+        {
+          "title": "TVアニメ『シスター・プリンセス』がYouTubeにて無料公開決定。12月4日21時から2027年1月4日まで、『シスター・プリンセス』全26話と続編『Re Pure』全13話を一挙に楽しめる",
+          "link": "https://news.denfaminicogamer.jp/news/2612043q",
+          "source": "電ファミニコゲーマー",
+          "sourceId": "denfami",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-04T09:00:27.000Z",
+          "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/3925c1e49ba96382ddda808210cd99b3-731x1024.jpg"
+        },
+        {
+          "title": "『テレビアニメ「ゲルぴよ」FES.』第1弾出演者を一挙解禁！新田恵海、福本大晴ら豪華出演陣が決定！",
+          "link": "https://www.lisani.jp/0000323607/",
+          "source": "リスアニ！",
+          "sourceId": "lisani",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-04T11:00:42.000Z",
+          "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612041800-yh-015.jpg"
+        }
+      ],
+      "image": "https://animeanime.jp/imgs/ogp_f/963285.png"
+    },
+    {
+      "key": "manga",
+      "label": "漫画",
+      "en": "MANGA",
+      "items": [
+        {
+          "title": "漫画家の梅津葉子さん、脳梗塞で死去 少年ガンガン編集部発表『金装のヴェルメイユ』連載終了",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9QOFV5cEtGRjlrYTdpLWJGdWpQVHBNSmUwZGlXUjUyU0trbFNabmFwWUZJZ09hNER3NzZ5MElZbVNFcVVmYS1OTlVlSnRDY21qa0ptV2RzbzZ6enltU1E?oc=5",
+          "source": "Google News 漫画",
+          "sourceId": "gnews-manga",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-04T16:38:54.000Z",
+          "image": ""
+        },
+        {
+          "title": "漫画家つのだじろうさん死去 「恐怖新聞」「うしろの百太郎」",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vYnl3c2tDWGtpS0VfbTA0TFBmRHV0US15Q2F2U3NmdC02ZEJGOUFFX0x3eFFFYWZOSUg1dl94c1pneVp4VXNwSzI5a29qWWs3WkE?oc=5",
+          "source": "Google News 漫画",
+          "sourceId": "gnews-manga",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-04T21:56:50.000Z",
+          "image": ""
+        },
+        {
+          "title": "たらちねジョンの新作読切がボニータに、疎遠になった趣味友達の訃報から始まる物語",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGV3JGc3VkMktPYUJncWtYODhzSEZ0dkM5c2hOVVhqdnV1Y0Z1c3Rhb0FRN3VrUjdTQndZNE4yN1MxeGNNcnVEdVpiZ2w?oc=5",
+          "source": "Google News コミックナタリー",
+          "sourceId": "gnews-natalie-comic",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-04T11:48:00.000Z",
+          "image": ""
+        },
+        {
+          "title": "クズ男の中に輝き見たプロデューサーが、前代未聞のアイドルグループを作る新連載（試し読みあり）",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBYSHJzZ3RsZ0M2d3g3U011V3RxdkRiVmlVbERfYXdMMTBydEpuSEtPMUU5UWRZTlpRTDRlYS1rZEc3cERoYWwxX2Vpc1Y?oc=5",
+          "source": "Google News コミックナタリー",
+          "sourceId": "gnews-natalie-comic",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-05T02:00:00.000Z",
+          "image": ""
+        },
+        {
+          "title": "【今週の注目記事】「ミラクル☆ガールズ」の秋元奈美が死去",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5UT0l4bjQxOFlGVmZSWGpJalpxRHk4VkNOOFZ5ckdjTndjekVFY01QZWhSR014aUNxV0dEenFPLUdrdGlsNHgtRTlRM0w?oc=5",
+          "source": "Google News コミックナタリー",
+          "sourceId": "gnews-natalie-comic",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-04T15:00:00.000Z",
+          "image": ""
+        }
+      ],
+      "image": ""
+    },
+    {
+      "key": "movie",
+      "label": "电影",
+      "en": "MOVIES",
+      "items": [
+        {
+          "title": "『スパイダーマン：ビヨンド・ザ・スパイダーバース』日米同時公開決定 日本版ポスターも",
+          "link": "https://realsound.jp/movie/2026/12/post-2605005.html",
+          "source": "Real Sound 映画部",
+          "sourceId": "realsound-movie",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-05T01:36:52.000Z",
+          "image": ""
+        },
+        {
+          "title": "キム・ヘス×イ・ジェフン主演のミステリー捜査ドラマ『シグナル2』12月7日よりU-NEXTで日本初・独占配信決定！",
+          "link": "https://www.cinemacafe.net/article/2026/12/04/114666.html",
+          "source": "シネマカフェ",
+          "sourceId": "cinemacafe",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-04T01:13:13.000Z",
+          "image": "https://www.cinemacafe.net/imgs/ogp_f/851898.png"
+        },
+        {
+          "title": "マイケル・ケイン死去、ノーラン監督が涙の追悼「彼は私を大きく変えてくれた」",
+          "link": "https://www.moviecollection.jp/news/315809/",
+          "source": "MOVIE Collection",
+          "sourceId": "moviecollection",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-04T22:07:15.000Z",
+          "image": "https://www.moviecollection.jp/wp/wp-content/uploads/2026/12/99db5c1c67a9af6d67b46ecbfb500f6e-780x847.png"
+        },
+        {
+          "title": "映画『全領域異常解決室』2作の公開日＆サブタイトル決定 ドラマキャスト勢揃いの特報も",
+          "link": "https://realsound.jp/movie/2026/12/post-2605017.html",
+          "source": "Real Sound 映画部",
+          "sourceId": "realsound-movie",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-05T01:50:18.000Z",
+          "image": ""
+        },
+        {
+          "title": "チ・チャンウク、2月の日本ファンミーティング公演詳細解禁！ファンクラブ先行受付が本日12/4（金）18時よりスタート！",
+          "link": "https://www.cinemacafe.net/article/2026/12/04/114691.html",
+          "source": "シネマカフェ",
+          "sourceId": "cinemacafe",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-04T08:43:15.000Z",
+          "image": ""
+        }
+      ],
+      "image": "https://www.cinemacafe.net/imgs/ogp_f/851898.png"
+    },
+    {
+      "key": "music",
+      "label": "音乐",
+      "en": "MUSIC",
+      "items": [
+        {
+          "title": "「そろそろ寿司を食べないと死ぬぜ！」第3作の正式タイトルは「ジ・アース」に決定。配信は2027年上旬に延期され，主題歌のデモ音源が公開",
+          "link": "https://www.4gamer.net/games/064/G106420/20261204073/",
+          "source": "4Gamer.net",
+          "sourceId": "4gamer",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-04T13:35:37.000Z",
+          "image": "https://www.4gamer.net/games/064/G106420/20261204073/SS/001.jpg"
+        },
+        {
+          "title": "“音属性”キャラといえば？ 3位「ONE PIECE」ウタ＆「ラブライブ」真姫、2位「マッシュル」マカロン、1位はド派手な… ＜26年版＞",
+          "link": "https://animeanime.jp/article/2026/12/05/105369.html",
+          "source": "アニメ！アニメ！",
+          "sourceId": "animeanime",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-05T03:15:03.000Z",
+          "image": ""
+        },
+        {
+          "title": "『HELIOS Rising Heroes（エリオスR）』オリジナル・サウンドトラック Vol.4配信決定！",
+          "link": "https://www.lisani.jp/0000323532/",
+          "source": "リスアニ！",
+          "sourceId": "lisani",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-04T04:00:00.000Z",
+          "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612031800-yh-011.jpg"
+        },
+        {
+          "title": "CHiCO with HoneyWorks、「世界は恋に落ちている」Music Videoが1億回再生突破！1億回再生を記念して、再始動ツアーのライブ映像を公開！",
+          "link": "https://www.lisani.jp/0000323602/",
+          "source": "リスアニ！",
+          "sourceId": "lisani",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-04T10:00:51.000Z",
+          "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612041800-yh-003.jpg"
+        },
+        {
+          "title": "4s4ki、活動休止期間を経て再始動 生誕ワンマンライブ『4444年』開催＆新アーティスト写真公開",
+          "link": "https://realsound.jp/2026/12/post-2604439.html",
+          "source": "Real Sound 音楽",
+          "sourceId": "realsound-music",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-04T09:00:31.000Z",
+          "image": ""
+        }
+      ],
+      "image": "https://www.4gamer.net/games/064/G106420/20261204073/SS/001.jpg"
+    }
+  ],
+  "birthdays": [
+    {
+      "name": "ルルーシュ・ランペルージ",
+      "work": "コードギアス 反逆のルルーシュ",
+      "favourites": 28293
+    },
+    {
+      "name": "赤葦京治",
+      "work": "ハイキュー!! セカンドシーズン",
+      "favourites": 3257
+    },
+    {
+      "name": "宝多六花",
+      "work": "SSSS.GRIDMAN",
+      "favourites": 2455
+    }
+  ],
+  "stats": {
+    "sources": 37,
+    "sourcesOk": 31,
+    "fetched": 1472,
+    "accepted": 928,
+    "filtered": 544,
+    "heroImages": 4
+  }
+}
