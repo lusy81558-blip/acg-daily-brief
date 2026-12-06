@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T03:39:58.390Z",
+  "timezone": "Asia/Shanghai",
+  "sections": [
+    {
+      "key": "game",
+      "label": "游戏",
+      "en": "GAMES",
+      "items": [
+        {
+          "title": "Doom Breaker roguelike action game announced for PS5, Xbox Series, Switch 2, and PC",
+          "link": "https://www.gematsu.com/2026/12/doom-breaker-roguelike-action-game-announced-for-ps5-xbox-series-switch-2-and-pc",
+          "source": "Gematsu",
+          "sourceId": "gematsu",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-04T06:42:06.000Z",
+          "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Doom-Breaker-Game_12-04-26.jpg"
+        },
+        {
+          "title": "クトゥルフ神話の怪異に最大4人で挑む。協力ゲーム「アーカムホラー ザ・カードゲーム」，公式デジタル版をSteamで2027年発売決定",
+          "link": "https://www.4gamer.net/games/064/G106421/20261205007/",
+          "source": "4Gamer.net",
+          "sourceId": "4gamer",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-05T03:57:35.000Z",
+          "image": "https://www.4gamer.net/games/064/G106421/20261205007/SS/006.jpg"
+        },
+        {
+          "title": "Appleが2026年のApp Store Awardsの受賞作を発表、iPhoneベストゲームは「BALL x PIT」でiPadベストゲームは「アークナイツ：エンドフィールド」",
+          "link": "https://gigazine.net/news/20261204-apple-2026-app-store-awards/",
+          "source": "GIGAZINE",
+          "sourceId": "gigazine",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-04T06:33:00.000Z",
+          "image": ""
+        },
+        {
+          "title": "累計100万本を突破した穴掘りゲームの続編「A Game About Digging A Hole Together」，本日23：00発売。最大4人で協力プレイ",
+          "link": "https://www.4gamer.net/games/046/G104608/20261204031/",
+          "source": "4Gamer.net",
+          "sourceId": "4gamer",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-04T08:00:00.000Z",
+          "image": ""
+        },
+        {
+          "title": "「『Winning Post』シリーズ新作発表番組」を12月8日20：00より配信決定",
+          "link": "https://www.4gamer.net/games/999/G999903/20261204063/",
+          "source": "4Gamer.net",
+          "sourceId": "4gamer",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-04T11:59:02.000Z",
+          "image": ""
+        }
+      ],
+      "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Doom-Breaker-Game_12-04-26.jpg"
+    },
+    {
+      "key": "anime",
+      "label": "动画",
+      "en": "ANIME",
+      "items": [
+        {
+          "title": "『悪役令嬢の追放後！教会改革ごはんで悠々シスター暮らし』TVアニメ化決定！2027年放送開始！ティザービジュアルを公開！",
+          "link": "https://www.lisani.jp/0000323639/",
+          "source": "リスアニ！",
+          "sourceId": "lisani",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-05T04:00:29.000Z",
+          "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612041800-yh-012.jpg"
+        },
+        {
+          "title": "原作累計発行部数100万部突破！Netflixシリーズ アニメ「フールナイト」配信記念PVが公開！",
+          "link": "https://www.lisani.jp/0000323654/",
+          "source": "リスアニ！",
+          "sourceId": "lisani",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-05T09:00:50.000Z",
+          "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612051800-yh-001.jpg"
+        },
+        {
+          "title": "「おねがいアイプリ」TVアニメ2期制作決定！初の作品単独ライブを2月開催",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxeFpvemk4c1FKX2hZZTVFVHQ1cEZGbnpwMHBRSXZVMWh2czlsdS02S2o0WGRFLTh1T0ROT2dmVHlFVVNGSFdLUVhHN18?oc=5",
+          "source": "Google News コミックナタリー",
+          "sourceId": "gnews-natalie-comic",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-05T11:53:00.000Z",
+          "image": ""
+        },
+        {
+          "title": "TVアニメ『シスター・プリンセス』がYouTubeにて無料公開決定。12月4日21時から2027年1月4日まで、『シスター・プリンセス』全26話と続編『Re Pure』全13話を一挙に楽しめる",
+          "link": "https://news.denfaminicogamer.jp/news/2612043q",
+          "source": "電ファミニコゲーマー",
+          "sourceId": "denfami",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-04T09:00:27.000Z",
+          "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/3925c1e49ba96382ddda808210cd99b3-731x1024.jpg"
+        },
+        {
+          "title": "The Apothecary Diaries Film Streams Final Trailer",
+          "link": "https://www.animenewsnetwork.com/news/2026-12-05/the-apothecary-diaries-film-streams-final-trailer/.244504",
+          "source": "Anime News Network",
+          "sourceId": "ann",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-06T00:27:06.000Z",
+          "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKA/youtube/svtWY6BoTek.jpg"
+        }
+      ],
+      "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612041800-yh-012.jpg"
+    },
+    {
+      "key": "manga",
+      "label": "漫画",
+      "en": "MANGA",
+      "items": [
+        {
+          "title": "漫画家の梅津葉子さん、脳梗塞で死去 少年ガンガン編集部発表『金装のヴェルメイユ』連載終了",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yenNueVE3VjlrRl9Eci1Wbk0xQXpEQkw1TFpXYThuQ3VHZGpIMGpaNGlpZFVEd0dnV20wMGQ5b015NFAxNTR1OXlzVktTc2JwUmlNbkp2UGF2MFladVE?oc=5",
+          "source": "Google News 漫画",
+          "sourceId": "gnews-manga",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-05T20:37:21.000Z",
+          "image": ""
+        },
+        {
+          "title": "大豆田、タイザン5、大鳥雄介の「少年ジャンプ＋」読み切り漫画3作をProduction I.Gなどがアニメ化 オムニバス映画「ジャンプ＋SHORTS」27年公開 : 映画ニュース",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBRc2xSTjJ3b2NBeWZlTEkxc3RER25Kd0JXOFVmQl90VlI1OW40X2x1MVRkQnV4MmdBQkE4OEhyeWtUZmcyb1d5NA?oc=5",
+          "source": "Google News 漫画",
+          "sourceId": "gnews-manga",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-05T23:00:00.000Z",
+          "image": ""
+        },
+        {
+          "title": "瀬戸康史ら出演「キュー」WOWOWで放送決定、有村架純「新たな気付きをもらえる作品」",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBTX0FXMUx3WFNwS1A5ek9wOWlCempnOFdoalBUblczN2JzQVVkVnV2QWNnUDRFbkl5ZXl0dWtCVEQxYkxMdElKQzdPVUY?oc=5",
+          "source": "Google News コミックナタリー",
+          "sourceId": "gnews-natalie-comic",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-06T03:15:00.000Z",
+          "image": ""
+        },
+        {
+          "title": "漫画家・つのだじろうさん死去 作家ら著名人が追悼",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjdG9LLXlFbzQ2d3g3MHhOUXRXZU5VWUkxUjB5Z3dvMTlwNDVRU3JaYUszdzc1Z2xlMVhDemlzLUJzTHk4QVp3QW1Xc2tmR21DUGc?oc=5",
+          "source": "Google News 漫画",
+          "sourceId": "gnews-manga",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-05T18:35:23.000Z",
+          "image": ""
+        },
+        {
+          "title": "M!LK山中柔太朗主演「週刊連載Fの大罪」新キャスト発表、マンガ家役でRE-GE那須ほほみが出演（コメントあり）",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBvMjFVUkxoWXlocVVWcnRESU95czRzWlhEd1pmX19ZbnBTc05ycWlQekhtOU5rRWZWSncxU0pGQjc2aXZVdUZGd2NISEQ?oc=5",
+          "source": "Google News コミックナタリー",
+          "sourceId": "gnews-natalie-comic",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-05T22:00:00.000Z",
+          "image": ""
+        }
+      ],
+      "image": ""
+    },
+    {
+      "key": "movie",
+      "label": "电影",
+      "en": "MOVIES",
+      "items": [
+        {
+          "title": "『PROJECT R.E.D.』第3弾は“クッキングヒーロー” 『鉄火ノ超理人 メシアガレイド』放送決定",
+          "link": "https://realsound.jp/movie/2026/12/post-2605288.html",
+          "source": "Real Sound 映画部",
+          "sourceId": "realsound-movie",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-06T01:00:08.000Z",
+          "image": "https://realsound.jp/wp-content/uploads/2026/12/20261206-mesiagalade-02.jpeg"
+        },
+        {
+          "title": "世界的大ヒットを記録した中国ドラマ『逐玉：翡翠の君』が、2027年1月にLaLa TVで放送決定！",
+          "link": "https://www.cinemacafe.net/article/2026/12/06/114718.html",
+          "source": "シネマカフェ",
+          "sourceId": "cinemacafe",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-06T02:43:13.000Z",
+          "image": ""
+        },
+        {
+          "title": "米津玄師が4世代で首位を独占、M!LKも大躍進！ 2026年の年代別カラオケ年間ランキング発表",
+          "link": "https://www.moviecollection.jp/news/315670/",
+          "source": "MOVIE Collection",
+          "sourceId": "moviecollection",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-05T23:04:08.000Z",
+          "image": "https://www.moviecollection.jp/wp/wp-content/uploads/2026/12/sub1-2.png"
+        },
+        {
+          "title": "‘Concrete Land’ and ‘Fruits of Despair’ Among IDA Award Winners",
+          "link": "https://variety.com/2026/film/news/2026-international-documentary-association-award-winners-1236966750/",
+          "source": "Variety",
+          "sourceId": "variety",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-06T00:02:14.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/11/Concrete-Land-family.jpg"
+        },
+        {
+          "title": "‘Road House 2’ Reveals Release Date",
+          "link": "https://variety.com/2026/film/news/road-house-2-release-date-jake-gyllenhaal-1236966411/",
+          "source": "Variety",
+          "sourceId": "variety",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-05T22:05:00.000Z",
+          "image": "https://variety.com/wp-content/uploads/2024/02/MCDROHO_ZU002.jpg"
+        }
+      ],
+      "image": "https://realsound.jp/wp-content/uploads/2026/12/20261206-mesiagalade-02.jpeg"
+    },
+    {
+      "key": "music",
+      "label": "音乐",
+      "en": "MUSIC",
+      "items": [
+        {
+          "title": "「そろそろ寿司を食べないと死ぬぜ！」第3作の正式タイトルは「ジ・アース」に決定。配信は2027年上旬に延期され，主題歌のデモ音源が公開",
+          "link": "https://www.4gamer.net/games/064/G106420/20261204073/",
+          "source": "4Gamer.net",
+          "sourceId": "4gamer",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-04T13:35:37.000Z",
+          "image": "https://www.4gamer.net/games/064/G106420/20261204073/SS/001.jpg"
+        },
+        {
+          "title": "“音属性”キャラといえば？ 3位「ONE PIECE」ウタ＆「ラブライブ」真姫、2位「マッシュル」マカロン、1位はド派手な… ＜26年版＞",
+          "link": "https://animeanime.jp/article/2026/12/05/105369.html",
+          "source": "アニメ！アニメ！",
+          "sourceId": "animeanime",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-05T03:15:03.000Z",
+          "image": ""
+        },
+        {
+          "title": "米津玄師、『劇場版 薬屋のひとりごと 亡妃の秘宝』主題歌「春が灯り」12月14日デジタルリリース！緊迫の最終予告映像も公開！",
+          "link": "https://www.lisani.jp/0000323680/",
+          "source": "リスアニ！",
+          "sourceId": "lisani",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-05T23:00:51.000Z",
+          "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612051800-yh-009.jpg"
+        },
+        {
+          "title": "人気コミックス『この音とまれ！』完結を記念して、約10年ぶりとなる箏曲コンサートが開催決定！原作者アミューからのコメントが到着！",
+          "link": "https://www.lisani.jp/0000323664/",
+          "source": "リスアニ！",
+          "sourceId": "lisani",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-05T11:00:36.000Z",
+          "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612051800-yh-003.jpg"
+        },
+        {
+          "title": "FANTASTICS、デビュー8周年当日のEXILEのライブにサプライズ出演 全国ツアー追加公演も発表",
+          "link": "https://realsound.jp/2026/12/post-2605311.html",
+          "source": "Real Sound 音楽",
+          "sourceId": "realsound-music",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-06T02:52:52.000Z",
+          "image": ""
+        }
+      ],
+      "image": "https://www.4gamer.net/games/064/G106420/20261204073/SS/001.jpg"
+    }
+  ],
+  "birthdays": [
+    {
+      "name": "椎名真昼",
+      "work": "お隣の天使様にいつの間にか駄目人間にされていた件",
+      "favourites": 3397
+    },
+    {
+      "name": "川本ひなた",
+      "work": "３月のライオン",
+      "favourites": 3007
+    },
+    {
+      "name": "엔도르시자하드",
+      "work": "神之塔 -Tower of God-",
+      "favourites": 1635
+    }
+  ],
+  "stats": {
+    "sources": 37,
+    "sourcesOk": 31,
+    "fetched": 1473,
+    "accepted": 780,
+    "filtered": 693,
+    "heroImages": 4
+  }
+}
