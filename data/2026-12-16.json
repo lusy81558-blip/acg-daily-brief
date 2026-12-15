@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-15T16:21:42.712Z",
+  "timezone": "Asia/Shanghai",
+  "sections": [
+    {
+      "key": "game",
+      "label": "游戏",
+      "en": "GAMES",
+      "items": [
+        {
+          "title": "任天堂の最新情報が届く「Nintendo Today!」アップデートが12月17日に配信決定。関連するコンテンツやゲームタイトルの情報が届く「フォローボタン」が追加",
+          "link": "https://news.denfaminicogamer.jp/news/2612153n",
+          "source": "電ファミニコゲーマー",
+          "sourceId": "denfami",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-15T13:58:14.000Z",
+          "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/image.png"
+        },
+        {
+          "title": "Monster Jam Mania announced for PS5, Xbox Series, Switch 2, Switch, and PC",
+          "link": "https://www.gematsu.com/2026/12/monster-jam-mania-announced-for-ps5-xbox-series-switch-2-switch-and-pc",
+          "source": "Gematsu",
+          "sourceId": "gematsu",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-15T16:02:33.000Z",
+          "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Monster-Jam-Mania-Ann_12-15-26.jpg"
+        },
+        {
+          "title": "Robot party brawler Crushed Nuts announced for PS5, Xbox Series, Xbox One, Switch, and PC; now available",
+          "link": "https://www.gematsu.com/2026/12/robot-party-brawler-crushed-nuts-announced-for-ps5-xbox-series-xbox-one-switch-and-pc-now-available",
+          "source": "Gematsu",
+          "sourceId": "gematsu",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-15T14:49:11.000Z",
+          "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Crushed-Nuts-Launch_12-15-26.jpg"
+        },
+        {
+          "title": "Tainted Grail: A King Foretold announced for PS5, Xbox Series, and PC",
+          "link": "https://www.gematsu.com/2026/12/tainted-grail-a-king-foretold-announced-for-ps5-xbox-series-and-pc",
+          "source": "Gematsu",
+          "sourceId": "gematsu",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-15T16:14:11.000Z",
+          "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Tainted-Grail-King-Foretold_12-15-26.jpg"
+        },
+        {
+          "title": "Co-op platformer Whisk launches February 18, 2027 for PS5, Xbox Series, Switch 2, PS4, Xbox One, Switch, and PC",
+          "link": "https://www.gematsu.com/2026/12/co-op-platformer-whisk-launches-february-18-2027-for-ps5-xbox-series-switch-2-ps4-xbox-one-switch-and-pc",
+          "source": "Gematsu",
+          "sourceId": "gematsu",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-15T15:04:50.000Z",
+          "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Whisk-Date_12-15-26.jpg"
+        }
+      ],
+      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/image.png"
+    },
+    {
+      "key": "anime",
+      "label": "动画",
+      "en": "ANIME",
+      "items": [
+        {
+          "title": "「春の嵐とモンスター」TVアニメ化＆27年放送！上田麗奈＆内山昂輝がメインキャストに“この激メロ男子、とんでもない猛獣《モンスター》でした。”",
+          "link": "https://animeanime.jp/article/2026/12/15/105643.html",
+          "source": "アニメ！アニメ！",
+          "sourceId": "animeanime",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-15T02:35:02.000Z",
+          "image": "https://animeanime.jp/imgs/ogp_f/967374.jpg"
+        },
+        {
+          "title": "TVアニメ『悠久の愚者アズリーの、賢者のすゝめ』エンディング主題歌、ARCANA PROJECT「ミライノビジョン」の描き下ろしジャケット解禁！",
+          "link": "https://www.lisani.jp/0000324359/",
+          "source": "リスアニ！",
+          "sourceId": "lisani",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-15T04:00:56.000Z",
+          "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612141800-yh-013.jpg"
+        },
+        {
+          "title": "Necromancer Isekai Anime Streams Teaser",
+          "link": "https://www.animenewsnetwork.com/news/2026-12-15/necromancer-isekai-anime-streams-teaser/.244802",
+          "source": "Anime News Network",
+          "sourceId": "ann",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-15T08:02:15.000Z",
+          "image": ""
+        },
+        {
+          "title": "アニメファンが選ぶ2026年『今年の漢字』は？ 3位「煙」「神」「戦」、2位「薬」、1位は…「名探偵コナン」「超かぐや姫！」「ちいかわ」など話題作にちなんだ一文字がトップ！",
+          "link": "https://animeanime.jp/article/2026/12/14/105632.html",
+          "source": "アニメ！アニメ！",
+          "sourceId": "animeanime",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-14T09:05:02.000Z",
+          "image": ""
+        },
+        {
+          "title": "Live-Action My Noisy Roommate Series' Teaser Reveals Theme Song",
+          "link": "https://www.animenewsnetwork.com/news/2026-12-14/live-action-my-noisy-roommate-series-teaser-reveals-theme-song/.244758",
+          "source": "Anime News Network",
+          "sourceId": "ann",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-14T22:30:00.000Z",
+          "image": ""
+        }
+      ],
+      "image": "https://animeanime.jp/imgs/ogp_f/967374.jpg"
+    },
+    {
+      "key": "manga",
+      "label": "漫画",
+      "en": "MANGA",
+      "items": [
+        {
+          "title": "ガンダム「ジオンの再興」「MS戦記」のマンガ家・近藤和久さんが逝去― ガンダムエース＆ホビージャパン編集部が追悼",
+          "link": "https://animeanime.jp/article/2026/12/15/105656.html",
+          "source": "アニメ！アニメ！",
+          "sourceId": "animeanime",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-15T08:39:41.000Z",
+          "image": "https://animeanime.jp/imgs/ogp_f/967768.jpg"
+        },
+        {
+          "title": "Gundam Manga Artist Kazuhisa Kondō Dies at 67",
+          "link": "https://www.animenewsnetwork.com/news/2026-12-15/gundam-manga-artist-kazuhisa-kondo-dies-at-67/.244805",
+          "source": "Anime News Network",
+          "sourceId": "ann",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-15T12:05:41.000Z",
+          "image": ""
+        },
+        {
+          "title": "近藤和久が死去、「ガンダム」シリーズのコミカライズを数多く手がける",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBUWlVWbUwxY0lqVjdxRFZmLUdVUWJBWFBvUF91QV8wX3BxeVZyZEN5bGN1SnVVZEtpZ3NkLWtRWnRMcU54Ulc4UXhNVEQ?oc=5",
+          "source": "Google News コミックナタリー",
+          "sourceId": "gnews-natalie-comic",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-15T09:23:00.000Z",
+          "image": ""
+        },
+        {
+          "title": "少女漫画誌「なかよし」12月号で連載開始漫画の中止を発表「先生の信頼を損なった」",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeDBLbEZNUDBjZmlsVmRLQTRUU00zWFJxbkViR1pBd3cwUGlXSGFOREcySzNjODV4RkNTUnBWN3EzM3FCRzEwT2MzQkJFSllmbFJNR2kxTDJtTTZrelBnRFBMT0VickFQZUxhdU4yR0Myc1dQcFE0R0Q5RUIyRXAtb2hUUjBVbWR1UWkyNEliLWJOM0VzX3c?oc=5",
+          "source": "Google News 漫画",
+          "sourceId": "gnews-manga",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-15T06:22:30.000Z",
+          "image": ""
+        },
+        {
+          "title": "漫画誌ハルタ 25年9月死去の笠井スイさんの「ジゼル・アラン番外編」掲載へ「亡くなる直前まで執筆」（スポニチアネックス）",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jSnN5N2Z4MDBEWXFaUV9mUkdTZFZhdmI2QVJ0MUZCQVZOYXZ2WEctcWVSMzFmdDM2UTA4MVpPN3lsVjVjWTdQbkF5aC02M0E4dGN1QTc1LUZTRV9LUDE4Y3F1M0FUdE0tbUN5OHIyempLTGJkTGdvMUhUSkp5VWM?oc=5",
+          "source": "Google News 漫画",
+          "sourceId": "gnews-manga",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-15T09:07:22.000Z",
+          "image": ""
+        }
+      ],
+      "image": "https://animeanime.jp/imgs/ogp_f/967768.jpg"
+    },
+    {
+      "key": "movie",
+      "label": "电影",
+      "en": "MOVIES",
+      "items": [
+        {
+          "title": "『いろはの恋』が描いた緻密で優しい“100万分の1の奇跡” 向井康二は今期ドラマのMVP？",
+          "link": "https://realsound.jp/movie/2026/12/post-2614919.html",
+          "source": "Real Sound 映画部",
+          "sourceId": "realsound-movie",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-15T14:10:21.000Z",
+          "image": ""
+        },
+        {
+          "title": "原作を知れば楽しさ倍増！ 実写化が待ち遠しい漫画4作品をピックアップ！",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QbV81MmlPdTlQR2kyOEJNd3ZZR2tuUVlqcW9FNFY4V3JaYnJSV0R2WTJYUUh2RkNQMDJhSWkweHVJWnhJYjFDbHA2NUs2X2JXclhYQUtuV2JvaXRFSi1n?oc=5",
+          "source": "Google News 漫画",
+          "sourceId": "gnews-manga",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-15T10:30:25.000Z",
+          "image": ""
+        },
+        {
+          "title": "‘Mayor of Kingstown’ Final Season Trailer: Jeremy Renner Goes to War",
+          "link": "https://variety.com/2026/tv/news/mayor-of-kingstown-final-season-5-trailer-jeremy-renner-1236975104/",
+          "source": "Variety",
+          "sourceId": "variety",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-15T16:00:00.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/12/MOK_S5_JLP_UNIT_0605_0288_RT.jpg"
+        },
+        {
+          "title": "エド・シーラン、アンドレア・ボチェッリも特別出演 『ローマでラブ・アゲイン！』公開決定",
+          "link": "https://realsound.jp/movie/2026/12/post-2614158.html",
+          "source": "Real Sound 映画部",
+          "sourceId": "realsound-movie",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-15T08:00:29.000Z",
+          "image": ""
+        },
+        {
+          "title": "『幻惑の恋』キービジュアルと予告編が到着！ディズニープラス スターにて1月6日（水）より独占配信開始！",
+          "link": "https://www.cinemacafe.net/article/2026/12/15/115007.html",
+          "source": "シネマカフェ",
+          "sourceId": "cinemacafe",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-15T09:13:14.000Z",
+          "image": ""
+        }
+      ],
+      "image": "https://variety.com/wp-content/uploads/2026/12/MOK_S5_JLP_UNIT_0605_0288_RT.jpg"
+    },
+    {
+      "key": "music",
+      "label": "音乐",
+      "en": "MUSIC",
+      "items": [
+        {
+          "title": "TVアニメ『アルカナディア』、2027年1月9日（土）より放送開始！OPテーマ＆EDテーマ情報解禁！",
+          "link": "https://www.lisani.jp/0000324391/",
+          "source": "リスアニ！",
+          "sourceId": "lisani",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-15T12:00:47.000Z",
+          "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612151800-yh-008.png"
+        },
+        {
+          "title": "米津玄師『劇場版 薬屋』主題歌MVが170万回再生突破 「一部ネタバレ」警告も話題",
+          "link": "https://magmix.jp/post/390495",
+          "source": "マグミクス",
+          "sourceId": "magmix",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-15T11:10:00.000Z",
+          "image": "https://magmix.jp/wp-content/uploads/2027/12/261215_yonezu_00.jpg"
+        },
+        {
+          "title": "Keke Palmer to Host 2027 Actor Awards Presented by SAG-AFTRA",
+          "link": "https://www.billboard.com/music/awards/keke-palmer-host-2027-actor-awards-sag-aftra-1236406816/",
+          "source": "Billboard",
+          "sourceId": "billboard-us",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-15T16:02:52.000Z",
+          "image": "https://www.billboard.com/wp-content/uploads/2026/10/P108AIG1-e1793376132241.jpg?w=237&h=147&crop=1"
+        },
+        {
+          "title": "Melissa McCarthy to Receive Golden Globes’ Carol Burnett Award",
+          "link": "https://www.billboard.com/music/awards/melissa-mccarthy-golden-globes-carol-burnett-award-2027-1236399521/",
+          "source": "Billboard",
+          "sourceId": "billboard-us",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-15T15:49:46.000Z",
+          "image": "https://www.billboard.com/wp-content/uploads/2026/07/2286122003-e1784655962484.jpg?w=237&h=147&crop=1"
+        },
+        {
+          "title": "Vydia Founder/CEO Roy LaManna Announces Exit",
+          "link": "https://www.billboard.com/pro/vydia-founder-ceo-roy-lamanna-exit/",
+          "source": "Billboard",
+          "sourceId": "billboard-us",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-15T15:00:00.000Z",
+          "image": "https://www.billboard.com/wp-content/uploads/2026/12/Federica-Tremolada-Billboard-1800.jpg?w=237&h=147&crop=1"
+        }
+      ],
+      "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612151800-yh-008.png"
+    }
+  ],
+  "birthdays": [
+    {
+      "name": "佐切",
+      "work": "地獄楽",
+      "favourites": 3307
+    },
+    {
+      "name": "クルミ",
+      "work": "リコリス・リコイル",
+      "favourites": 771
+    },
+    {
+      "name": "近江彼方",
+      "work": "ラブライブ！虹ヶ咲学園スクールアイドル同好会",
+      "favourites": 435
+    }
+  ],
+  "stats": {
+    "sources": 37,
+    "sourcesOk": 31,
+    "fetched": 1446,
+    "accepted": 901,
+    "filtered": 545,
+    "heroImages": 5
+  }
+}
