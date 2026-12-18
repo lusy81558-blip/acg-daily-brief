@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T01:54:05.043Z",
+  "timezone": "Asia/Shanghai",
+  "sections": [
+    {
+      "key": "game",
+      "label": "游戏",
+      "en": "GAMES",
+      "items": [
+        {
+          "title": "『エストポリス伝記 I＆II』が2027年4月22日に国内でも発売決定！Nintendo Switch、Switch 2、PS5、PC（Steam）向けに展開",
+          "link": "https://news.denfaminicogamer.jp/news/261217p",
+          "source": "電ファミニコゲーマー",
+          "sourceId": "denfami",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-17T02:14:42.000Z",
+          "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/est_bossbattle_04-1024x576.jpg"
+        },
+        {
+          "title": "『魔法少女ノ魔女裁判』Steam版のアップデートが2027年1月～3月に延期。Nintendo Switch版に収録された新規スチル、カットイン演出などが実装予定",
+          "link": "https://news.denfaminicogamer.jp/news/2612172c",
+          "source": "電ファミニコゲーマー",
+          "sourceId": "denfami",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-17T07:21:13.000Z",
+          "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/472fdf9d-2410-4ad7-a9d1-6a28f3f57d4a-1024x512.png"
+        },
+        {
+          "title": "10年以上発売が延期されていた期待作がいよいよリリース。「Squadron 42」，2027年6月30日に発売決定",
+          "link": "https://www.4gamer.net/games/332/G033241/20261217054/",
+          "source": "4Gamer.net",
+          "sourceId": "4gamer",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-17T12:29:34.000Z",
+          "image": "https://www.4gamer.net/games/332/G033241/20261217054/SS/001.jpg"
+        },
+        {
+          "title": "Everholm coming to PS5, Xbox Series, and Switch on January 7, 2027",
+          "link": "https://www.gematsu.com/2026/12/everholm-coming-to-ps5-xbox-series-and-switch-on-january-7-2027",
+          "source": "Gematsu",
+          "sourceId": "gematsu",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-17T18:57:36.000Z",
+          "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Everholme-Console_12-17-26.jpg"
+        },
+        {
+          "title": "Storybook Series: The Liar Princess / The Cruel King announced for PS5, Switch 2, and Switch",
+          "link": "https://www.gematsu.com/2026/12/storybook-series-the-liar-princess-the-cruel-king-announced-for-ps5-switch-2-and-switch",
+          "source": "Gematsu",
+          "sourceId": "gematsu",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-17T11:05:26.000Z",
+          "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Storybook-Series-NIS-Ann_12-17-26.jpg"
+        }
+      ],
+      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/est_bossbattle_04-1024x576.jpg"
+    },
+    {
+      "key": "anime",
+      "label": "动画",
+      "en": "ANIME",
+      "items": [
+        {
+          "title": "「みどりのマキバオー」新作アニメ制作決定！「リメイクじゃないの？続編てこと？」「スゴイのね～楽しみすぎるのね～」",
+          "link": "https://animeanime.jp/article/2026/12/16/105685.html",
+          "source": "アニメ！アニメ！",
+          "sourceId": "animeanime",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-16T08:50:12.000Z",
+          "image": "https://animeanime.jp/imgs/ogp_f/968328.jpg"
+        },
+        {
+          "title": "SFファンタジー「星旅少年」TVアニメ化&27年放送！主人公303役は潘めぐみ PV公開",
+          "link": "https://animeanime.jp/article/2026/12/17/105706.html",
+          "source": "アニメ！アニメ！",
+          "sourceId": "animeanime",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-17T09:00:03.000Z",
+          "image": ""
+        },
+        {
+          "title": "アニメ化してほしいゲームは？【家庭用編】「ぽこ あ ポケモン」「ゼルダの伝説」「大逆転裁判」…新展開が続く人気シリーズに注目！＜26年下半期版＞",
+          "link": "https://animeanime.jp/article/2026/12/17/105707.html",
+          "source": "アニメ！アニメ！",
+          "sourceId": "animeanime",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-17T09:15:03.000Z",
+          "image": ""
+        },
+        {
+          "title": "Giant Ojosama Anime Reveals Cast Member, Ending Theme Song",
+          "link": "https://www.animenewsnetwork.com/news/2026-12-17/giant-ojosama-anime-reveals-cast-member-ending-theme-song/.244926",
+          "source": "Anime News Network",
+          "sourceId": "ann",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-17T16:18:31.000Z",
+          "image": ""
+        },
+        {
+          "title": "The Fable Season 2 Anime's 2nd Promo Video Reveals Ending Theme Song",
+          "link": "https://www.animenewsnetwork.com/news/2026-12-17/the-fable-season-2-anime-2nd-promo-video-reveals-ending-theme-song/.244929",
+          "source": "Anime News Network",
+          "sourceId": "ann",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-17T15:35:33.000Z",
+          "image": ""
+        }
+      ],
+      "image": "https://animeanime.jp/imgs/ogp_f/968328.jpg"
+    },
+    {
+      "key": "manga",
+      "label": "漫画",
+      "en": "MANGA",
+      "items": [
+        {
+          "title": "林士平が編集長を務める新漫画メディア「6B」始動！「地獄楽」賀来ゆうじ「BLACK TORCH」タカキツヨシら注目作家の新連載が集結",
+          "link": "https://animeanime.jp/article/2026/12/16/105676.html",
+          "source": "アニメ！アニメ！",
+          "sourceId": "animeanime",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-16T03:45:32.000Z",
+          "image": "https://animeanime.jp/imgs/ogp_f/968091.png"
+        },
+        {
+          "title": "Mari Okazaki's Suppli Manga Gets Crossover Sequel 1-Shot with Uber Eats",
+          "link": "https://www.animenewsnetwork.com/news/2026-12-16/mari-okazaki-suppli-manga-gets-crossover-sequel-1-shot-with-uber-eats/.244785",
+          "source": "Anime News Network",
+          "sourceId": "ann",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-17T00:00:00.000Z",
+          "image": ""
+        },
+        {
+          "title": "【約12年ぶり】『名探偵マーニー』連載再開！2027年1月19日発売の「月刊チャンピオンRED」2027年3月号から「2年生編」がスタート",
+          "link": "https://news.denfaminicogamer.jp/news/261218f",
+          "source": "電ファミニコゲーマー",
+          "sourceId": "denfami",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-17T23:47:24.000Z",
+          "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/HZwJUeTaMAAHx5-1-713x1024.jpeg"
+        },
+        {
+          "title": "スーツオタク女子と冷徹御曹司のラブコメ新連載「かりそめ婚約、お見立て中」",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBUSWZ4dmJTVktkWHZmTXpQU2dXTkdDMnNjWVVIY3Y2TzF4Wnl1LUhESkVPOFJEU0tMN0hKd2FJMlM0dmYtZjFnaG9pN1g?oc=5",
+          "source": "Google News コミックナタリー",
+          "sourceId": "gnews-natalie-comic",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-17T09:25:00.000Z",
+          "image": ""
+        },
+        {
+          "title": "ヤンデレ女子に「馬乗りされて体力がなくなるまでやられる悪役」に転生する新連載（試し読みあり）",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5Cb3JrdVlnWkt3WWxodGZqalVZakVKeGJWdjJ2QWFPUVVfYXprMEdYUGFBVFRDUEViQTg4QmpUSWxmUlIwY0lORG5kSHg?oc=5",
+          "source": "Google News コミックナタリー",
+          "sourceId": "gnews-natalie-comic",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-17T09:53:00.000Z",
+          "image": ""
+        }
+      ],
+      "image": "https://animeanime.jp/imgs/ogp_f/968091.png"
+    },
+    {
+      "key": "movie",
+      "label": "电影",
+      "en": "MOVIES",
+      "items": [
+        {
+          "title": "映画『ソニック vs メタルソニック／超！時空決戦！』ティザービジュアル第2弾が公開。時空を超えたバトル満載の場面写真も一挙解禁",
+          "link": "https://news.denfaminicogamer.jp/news/261218l",
+          "source": "電ファミニコゲーマー",
+          "sourceId": "denfami",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-18T01:00:51.000Z",
+          "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/8a70f0578ab7a4a1949b0faeb85f8e10-724x1024.jpg"
+        },
+        {
+          "title": "2PMジュノ、「FUNdex AWARDS 2026」でグローバル人気スター賞を受賞！2027年の活躍にも期待！",
+          "link": "https://www.cinemacafe.net/article/2026/12/17/115069.html",
+          "source": "シネマカフェ",
+          "sourceId": "cinemacafe",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-17T07:43:13.000Z",
+          "image": "https://www.cinemacafe.net/imgs/ogp_f/856225.jpg"
+        },
+        {
+          "title": "Marva Nabili, Iranian American Director of ‘The Sealed Soil,’ Dies at 85",
+          "link": "https://variety.com/2026/film/news/marva-nabili-dead-sealed-soil-1236978404/",
+          "source": "Variety",
+          "sourceId": "variety",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-17T22:44:03.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/12/DarrenPhotoofMarva.jpg"
+        },
+        {
+          "title": "2027年公開の新海誠監督作『窓』ヒロインは稲垣来泉（15） 朝ドラ3作出演の実力派抜擢に絶賛続々",
+          "link": "https://magmix.jp/post/391075",
+          "source": "マグミクス",
+          "sourceId": "magmix",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-17T22:40:00.000Z",
+          "image": "https://magmix.jp/wp-content/uploads/2027/09/20260928-inagaki-00.jpg"
+        },
+        {
+          "title": "ジュリアン・ムーア主演×ジェシー・アイゼンバーグ監督×エマ・ストーン製作『ザ・デビュー』予告編解禁 3月5日公開",
+          "link": "https://www.cinemacafe.net/article/2026/12/17/115044.html",
+          "source": "シネマカフェ",
+          "sourceId": "cinemacafe",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-16T23:00:03.000Z",
+          "image": ""
+        }
+      ],
+      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/8a70f0578ab7a4a1949b0faeb85f8e10-724x1024.jpg"
+    },
+    {
+      "key": "music",
+      "label": "音乐",
+      "en": "MUSIC",
+      "items": [
+        {
+          "title": "Cecil Holmes, Co-Founder of Casablanca Records, Dead at 89",
+          "link": "https://www.billboard.com/pro/cecil-holmes-death-casablanca-records-co-founder-dead-89/",
+          "source": "Billboard",
+          "sourceId": "billboard-us",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-17T22:14:40.000Z",
+          "image": "https://www.billboard.com/wp-content/uploads/2026/12/Harvey-goldsmith-press-billboard-1800.png?w=237&h=147&crop=1"
+        },
+        {
+          "title": "来年1月6日より放送を開始するTVアニメ『俺が100日で王になる』。作品を彩る主題歌アーティストを解禁！",
+          "link": "https://www.lisani.jp/0000324458/",
+          "source": "リスアニ！",
+          "sourceId": "lisani",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-17T04:00:46.000Z",
+          "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612161800-yh-015.jpg"
+        },
+        {
+          "title": "JAM Project、『スーパーロボット大戦』シリーズ楽曲でギネス世界記録(TM)認定！",
+          "link": "https://www.lisani.jp/0000324582/",
+          "source": "リスアニ！",
+          "sourceId": "lisani",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-17T12:00:36.000Z",
+          "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612171800-yh-009.jpg"
+        },
+        {
+          "title": "Jung Kook of BTS Reveals Which Music Video Look ‘Is the Closest’ to His ‘Actual Style’ in Real Life",
+          "link": "https://www.billboard.com/music/music-news/bts-jung-kook-video-look-closest-to-actual-style-1236409679/",
+          "source": "Billboard",
+          "sourceId": "billboard-us",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-17T22:48:03.000Z",
+          "image": "https://www.billboard.com/wp-content/uploads/2026/12/jung-kook-bts-gq-japan-screenshot-billboard-1800.jpg?w=237&h=147&crop=1"
+        },
+        {
+          "title": "Britney Spears’ Memoir Tops Music Biographies Chart on the Heels of Justin Timberlake’s Docuseries",
+          "link": "https://www.billboard.com/shop/britney-spears-the-woman-in-me-memoir-where-to-buy-online-1235407947/",
+          "source": "Billboard",
+          "sourceId": "billboard-us",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-17T21:55:43.000Z",
+          "image": "https://www.billboard.com/wp-content/uploads/2026/12/Shop-Britney-Spears-bestselling-memoir-online.jpg?w=942&h=623&crop=1"
+        }
+      ],
+      "image": "https://www.billboard.com/wp-content/uploads/2026/12/Harvey-goldsmith-press-billboard-1800.png?w=237&h=147&crop=1"
+    }
+  ],
+  "birthdays": [
+    {
+      "name": "市村琥珀",
+      "work": "うるわしの宵の月",
+      "favourites": 490
+    },
+    {
+      "name": "氷堂 美智留",
+      "work": "冴えない彼女の育てかた",
+      "favourites": 347
+    },
+    {
+      "name": "イデア・シュラウド",
+      "work": "ディズニー ツイステッドワンダーランド ザ アニメーション シーズン1「エピソード オブ ハーツラビュル」",
+      "favourites": 261
+    }
+  ],
+  "stats": {
+    "sources": 37,
+    "sourcesOk": 31,
+    "fetched": 1512,
+    "accepted": 1007,
+    "filtered": 505,
+    "heroImages": 5
+  }
+}
