@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T01:50:17.841Z",
+  "timezone": "Asia/Shanghai",
+  "sections": [
+    {
+      "key": "game",
+      "label": "游戏",
+      "en": "GAMES",
+      "items": [
+        {
+          "title": "「Grand Game Awards 2026」受賞作＆受賞者が発表。「バイオハザード レクイエム」が大賞を含む最多6冠。小島秀夫氏と宮崎英高氏が特別賞を受賞",
+          "link": "https://www.4gamer.net/games/917/G091773/20261219001/",
+          "source": "4Gamer.net",
+          "sourceId": "4gamer",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-18T15:35:40.000Z",
+          "image": "https://www.4gamer.net/games/917/G091773/20261219001/SS/001.jpg"
+        },
+        {
+          "title": "映画『ゼルダの伝説』のNintendo Directが12月22日23時より配信決定！初公開の映像で、初めて実写映画として描かれる「ゼルダの伝説」の世界を紹介",
+          "link": "https://news.denfaminicogamer.jp/news/2612182r",
+          "source": "電ファミニコゲーマー",
+          "sourceId": "denfami",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-18T14:02:43.000Z",
+          "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/HZ037BVbgAAGqQU.jpg"
+        },
+        {
+          "title": "‘Kingdom Hearts 4,’ ‘The Simpsons: Hit & Run’ Remake and More Big News From 2026 Game Awards",
+          "link": "https://variety.com/2026/gaming/news/kingdom-hearts-4-simpsons-game-awards-announcements-roundup-1236976889/",
+          "source": "Variety",
+          "sourceId": "variety",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-18T22:04:47.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/12/Kingdom-Hearts-4.png"
+        },
+        {
+          "title": "100万本ヒット連発、今Steamで猛烈にゲームを売り上げるパブリッシャーHooded Horseの成功の秘訣は何なのか？「ライバルはいない」幹部に訊いた",
+          "link": "https://automaton-media.com/articles/interviewsjp/hooded-horse-20261219-486034/",
+          "source": "AUTOMATON",
+          "sourceId": "automaton",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-19T01:02:28.000Z",
+          "image": "https://automaton-media.com/wp-content/uploads/2026/12/hoodedhorse-interview-20261219-001.jpg"
+        },
+        {
+          "title": "「007 ファースト・ライト」の続編が発表。開発と販売は引き続きIO Interactiveが担当",
+          "link": "https://www.4gamer.net/games/068/G106860/20261219002/",
+          "source": "4Gamer.net",
+          "sourceId": "4gamer",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-18T15:53:20.000Z",
+          "image": ""
+        }
+      ],
+      "image": "https://www.4gamer.net/games/917/G091773/20261219001/SS/001.jpg"
+    },
+    {
+      "key": "anime",
+      "label": "动画",
+      "en": "ANIME",
+      "items": [
+        {
+          "title": "『ラスボス少女アカリ』TVアニメ化決定 主演に青山吉能、特報PV＆ティザービジュアルも",
+          "link": "https://realsound.jp/movie/2026/12/post-2621202.html",
+          "source": "Real Sound 映画部",
+          "sourceId": "realsound-movie",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-19T01:10:14.000Z",
+          "image": "https://realsound.jp/wp-content/uploads/2026/12/20261219-lastbossakari-02.jpg"
+        },
+        {
+          "title": "アニメ化してほしいライトノベル・小説は？ 3位「グリムコネクト」、2位「不死探偵・冷堂紅葉」、1位は今年書籍化されたSFアクション！＜26年下半期版＞",
+          "link": "https://animeanime.jp/article/2026/12/18/105746.html",
+          "source": "アニメ！アニメ！",
+          "sourceId": "animeanime",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-18T10:31:16.000Z",
+          "image": "https://animeanime.jp/imgs/ogp_f/969101.jpg"
+        },
+        {
+          "title": "『こち亀』新作アニメ、2027年4月に放送へ。「列車よいとこの巻」「マグロ作りの巻」などアニメ化されるエピソードの一部が明らかに",
+          "link": "https://news.denfaminicogamer.jp/news/2612192g",
+          "source": "電ファミニコゲーマー",
+          "sourceId": "denfami",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-19T00:00:09.000Z",
+          "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/5-003-1024x576.png"
+        },
+        {
+          "title": "大人っぽランジェリーカットや、バニーガール変身姿も♪ 声優・上坂すみれの3rd写真集「すみれのはな」発売決定",
+          "link": "https://animeanime.jp/article/2026/12/18/105738.html",
+          "source": "アニメ！アニメ！",
+          "sourceId": "animeanime",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-18T08:30:04.000Z",
+          "image": ""
+        },
+        {
+          "title": "SFファンタジー「星旅少年」TVアニメ化&27年放送！主人公303役は潘めぐみ PV公開",
+          "link": "https://animeanime.jp/article/2026/12/17/105706.html",
+          "source": "アニメ！アニメ！",
+          "sourceId": "animeanime",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-17T09:00:03.000Z",
+          "image": ""
+        }
+      ],
+      "image": "https://realsound.jp/wp-content/uploads/2026/12/20261219-lastbossakari-02.jpg"
+    },
+    {
+      "key": "manga",
+      "label": "漫画",
+      "en": "MANGA",
+      "items": [
+        {
+          "title": "３０年前、『完結』した大人気漫画「ヤバい！」「泣ける」“延期”乗り越え【連載再開】待望のお知らせにファン感涙",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwWmdtSkFuZGJ4Q0JtRVIyNU56a2Uyb3kwaXF3dy1KbGNWNUVFU3V6X1FVYW1US1FEUzE5T1o5UjF6SV9qWVEwUGRpY3puMk0?oc=5",
+          "source": "Google News 漫画",
+          "sourceId": "gnews-manga",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-18T15:45:00.000Z",
+          "image": ""
+        },
+        {
+          "title": "法律で裁けない悪者を成敗する、ある住職の物語 ガンガンONLINE新連載",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nUlBWWEF3RWxxVmxFOVpjRlVFT0hEdUhyT1puNGlFZk4wZGs4Q2ZBY0hKUUVnODZNQjJXWER5eGVOVlc5SXhJa1VUU24?oc=5",
+          "source": "Google News コミックナタリー",
+          "sourceId": "gnews-natalie-comic",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-19T01:45:00.000Z",
+          "image": ""
+        },
+        {
+          "title": "美しいと、思ってしまうッ!! 『ひゃくえむ。』『チ。』のマンガ家「魚豊十周年展」開催！ 新作誕生の瞬間に立ち会えるかも!?【レポ】",
+          "link": "https://animeanime.jp/article/2026/12/19/105754.html",
+          "source": "アニメ！アニメ！",
+          "sourceId": "animeanime",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-19T01:30:03.000Z",
+          "image": ""
+        },
+        {
+          "title": "不倫相手の娘に惹かれる「蒼の不倫」＆実録猟師マンガ「漫画家、猟師になる」が完結",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5SblFxWUlRX2xLd3dObjlwdy10VHdnS0V5LWVZeUJhU1pobWg0b2c1NzZpanZLaWdjNlpkUlgxbU5EampvTE1pUzBjV08?oc=5",
+          "source": "Google News コミックナタリー",
+          "sourceId": "gnews-natalie-comic",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-18T08:17:00.000Z",
+          "image": ""
+        },
+        {
+          "title": "自社のサービスを漫画で紹介できる会社は？ D株式会社が縦読み漫画メディア「トゥーンエル」で自社の仕事を描く新連載を開始",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIMUVkZGVwenNneFJRdWNpcHZ4Z2hSbC1RZFB3b2NXbk5FQXFJODRSdDRhMFI3ZGZNeTdCU2pmUmFTOFZHTlF6Y2xJV1hLZ0FGU3NUYjZaUGpOMHM?oc=5",
+          "source": "Google News 漫画",
+          "sourceId": "gnews-manga",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-19T00:00:13.000Z",
+          "image": ""
+        }
+      ],
+      "image": ""
+    },
+    {
+      "key": "movie",
+      "label": "电影",
+      "en": "MOVIES",
+      "items": [
+        {
+          "title": "韓国MBCの年末授賞式『2026 MBC放送芸能大賞』『2026 MBC演技大賞』『2026 MBC歌謡大祭典』の3番組を、U-NEXTにて独占生配信決定！",
+          "link": "https://www.cinemacafe.net/article/2026/12/19/115112.html",
+          "source": "シネマカフェ",
+          "sourceId": "cinemacafe",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-19T01:13:15.000Z",
+          "image": "https://www.cinemacafe.net/imgs/ogp_f/856808.jpg"
+        },
+        {
+          "title": "朝ドラ『ブラッサム』第61話、洋画家・夏井銀児役で錦戸亮が初登場",
+          "link": "https://realsound.jp/movie/2026/12/post-2621256.html",
+          "source": "Real Sound 映画部",
+          "sourceId": "realsound-movie",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-18T23:15:36.000Z",
+          "image": ""
+        },
+        {
+          "title": "2PMジュノ、「FUNdex AWARDS 2026」でグローバル人気スター賞を受賞！2027年の活躍にも期待！",
+          "link": "https://www.cinemacafe.net/article/2026/12/17/115069.html",
+          "source": "シネマカフェ",
+          "sourceId": "cinemacafe",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-17T07:43:13.000Z",
+          "image": ""
+        },
+        {
+          "title": "‘Hawaii Five-O’ Star Chi McBride’s Cause of Death Revealed",
+          "link": "https://variety.com/2026/tv/news/chi-mcbride-cause-of-death-hawaii-five-o-1236963939/",
+          "source": "Variety",
+          "sourceId": "variety",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-18T22:07:39.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/12/MixCollage-02-Dec-2026-08-46-PM-3617.jpg"
+        },
+        {
+          "title": "アン・ヒョソプが初のシェフ役！ 韓国1位を競う料理サバイバルドラマ",
+          "link": "https://www.moviecollection.jp/news/319366/",
+          "source": "MOVIE Collection",
+          "sourceId": "moviecollection",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-18T22:28:35.000Z",
+          "image": "https://www.moviecollection.jp/wp/wp-content/uploads/2026/12/260928_FNTB_Still04.jpg"
+        }
+      ],
+      "image": "https://www.cinemacafe.net/imgs/ogp_f/856808.jpg"
+    },
+    {
+      "key": "music",
+      "label": "音乐",
+      "en": "MUSIC",
+      "items": [
+        {
+          "title": "Netflixシリーズアニメ「フールナイト」、本編映像×TempalayのOPテーマが織りなすスペシャルMVを公開！",
+          "link": "https://www.lisani.jp/0000324630/",
+          "source": "リスアニ！",
+          "sourceId": "lisani",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-18T23:00:04.000Z",
+          "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612181800-yh-010.jpg"
+        },
+        {
+          "title": "菊池風磨主演ドラマ『うたおや』主題歌はtimelesz「ザユウノメイ」 楽曲入り予告も公開へ",
+          "link": "https://realsound.jp/movie/2026/12/post-2620796.html",
+          "source": "Real Sound 映画部",
+          "sourceId": "realsound-movie",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-18T21:00:43.000Z",
+          "image": ""
+        },
+        {
+          "title": "『ラスト・サイレン』主題歌は優里の書き下ろし新曲に 趣里「とても感動しました」",
+          "link": "https://realsound.jp/movie/2026/12/post-2620666.html",
+          "source": "Real Sound 映画部",
+          "sourceId": "realsound-movie",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-18T20:30:08.000Z",
+          "image": "https://realsound.jp/wp-content/uploads/2026/12/20261219-lastsiren-99.jpg"
+        },
+        {
+          "title": "Mexico’s President Announces Tribute to Los Tigres del Norte: ‘We Haven’t Recognized Them as They Deserve’",
+          "link": "https://www.billboard.com/music/latin/mexicos-president-announces-tribute-to-los-tigres-del-norte-1236410503/",
+          "source": "Billboard",
+          "sourceId": "billboard-us",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-18T22:49:31.000Z",
+          "image": "https://www.billboard.com/wp-content/uploads/2026/06/Los-Tigres-del-Norte-cr-Fernando-Aceves-billboard-1800.jpg?w=237&h=147&crop=1"
+        },
+        {
+          "title": "Kvi Baba、新曲『しぬくらいに』がTVアニメ『メラ×デス 死神と僕の異常な恋』EDテーマに決定！",
+          "link": "https://www.lisani.jp/0000324612/",
+          "source": "リスアニ！",
+          "sourceId": "lisani",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-18T10:00:05.000Z",
+          "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612181800-yh-006.jpeg"
+        }
+      ],
+      "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612181800-yh-010.jpg"
+    }
+  ],
+  "birthdays": [
+    {
+      "name": "松野千冬",
+      "work": "東京リベンジャーズ",
+      "favourites": 7036
+    },
+    {
+      "name": "田所恵",
+      "work": "食戟のソーマ",
+      "favourites": 2147
+    },
+    {
+      "name": "ゾラ・イデアーレ",
+      "work": "ブラッククローバー",
+      "favourites": 1807
+    }
+  ],
+  "stats": {
+    "sources": 37,
+    "sourcesOk": 31,
+    "fetched": 1538,
+    "accepted": 1002,
+    "filtered": 536,
+    "heroImages": 4
+  }
+}
