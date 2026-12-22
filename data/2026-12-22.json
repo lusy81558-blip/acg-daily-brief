@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T03:40:01.767Z",
+  "timezone": "Asia/Shanghai",
+  "sections": [
+    {
+      "key": "game",
+      "label": "游戏",
+      "en": "GAMES",
+      "items": [
+        {
+          "title": "AIが演じる応募者を面接して，村の救世主を見つけ出す「ワケあり？即採用！〜村が地図から消えそうです！〜」，体験版をSteamで公開",
+          "link": "https://www.4gamer.net/games/068/G106889/20261221037/",
+          "source": "4Gamer.net",
+          "sourceId": "4gamer",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-21T10:27:14.000Z",
+          "image": "https://www.4gamer.net/games/068/G106889/20261221037/SS/003.jpg"
+        },
+        {
+          "title": "『デトロイト・ビカム・ヒューマン』カール役を演じた俳優のランス・ヘンリクセンさんが死去、86歳",
+          "link": "https://news.denfaminicogamer.jp/news/261222c",
+          "source": "電ファミニコゲーマー",
+          "sourceId": "denfami",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-21T22:13:09.000Z",
+          "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Comiccon_Brussels_2023_-_Lance_Henriksen_6-674x1024.jpg"
+        },
+        {
+          "title": "‘Star Wars: Knights of the Old Republic’ Remake Team on Player Character Changes, ‘Very Difficult 24 Hours’ Amid Pre-Game Awards Leak",
+          "link": "https://variety.com/2026/gaming/news/star-wars-knights-of-the-old-republic-leak-player-details-1236981651/",
+          "source": "Variety",
+          "sourceId": "variety",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-21T21:53:37.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/12/Star-Wars-Knights-of-the-Old-Republic.jpg"
+        },
+        {
+          "title": "突如現れた『アランドラ』の怪しいSteam移植版、開発元マトリックスが「一切関与してない」と明言。“勝手移植”疑惑に、本家が動く",
+          "link": "https://automaton-media.com/articles/newsjp/20261222-486370/",
+          "source": "AUTOMATON",
+          "sourceId": "automaton",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-22T01:28:04.000Z",
+          "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261222-486370-header.jpg"
+        },
+        {
+          "title": "ゲームの容量、AIでもっと小さく―任天堂の新たな圧縮技術の特許が公開。データは劣化なし、ロード時間の短縮も狙う",
+          "link": "https://www.inside-games.jp/article/2026/12/22/193145.html",
+          "source": "INSIDE",
+          "sourceId": "inside",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-22T03:15:03.000Z",
+          "image": ""
+        }
+      ],
+      "image": "https://www.4gamer.net/games/068/G106889/20261221037/SS/003.jpg"
+    },
+    {
+      "key": "anime",
+      "label": "动画",
+      "en": "ANIME",
+      "items": [
+        {
+          "title": "TVアニメ『SAKAMOTO DAYS』、JCC時代の坂本・南雲・リオンを描いたトリオビジュアル＆メインPV第2弾を解禁！EDテーマはWurtS書き下ろしの「MARK」に決定！",
+          "link": "https://www.lisani.jp/0000324788/",
+          "source": "リスアニ！",
+          "sourceId": "lisani",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-21T23:00:26.000Z",
+          "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612211800-yh-008.jpg"
+        },
+        {
+          "title": "「家庭教師ヒットマンREBORN!」新アニメが制作決定！原作者・天野明の描き下ろしイラストも公開",
+          "link": "https://animeanime.jp/article/2026/12/21/105824.html",
+          "source": "アニメ！アニメ！",
+          "sourceId": "animeanime",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-21T02:45:03.000Z",
+          "image": "https://animeanime.jp/imgs/ogp_f/970518.jpg"
+        },
+        {
+          "title": "声優・野田圭一が83歳で逝去―「ワンピース」「グレートマジンガー」など出演",
+          "link": "https://animeanime.jp/article/2026/12/21/105832.html",
+          "source": "アニメ！アニメ！",
+          "sourceId": "animeanime",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-21T05:03:51.000Z",
+          "image": ""
+        },
+        {
+          "title": "Voice Actor Keiichi Noda Dies at 83",
+          "link": "https://www.animenewsnetwork.com/news/2026-12-21/voice-actor-keiichi-noda-dies-at-83/.245086",
+          "source": "Anime News Network",
+          "sourceId": "ann",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-21T16:26:26.000Z",
+          "image": ""
+        },
+        {
+          "title": "【ニコニコ漫画 年間ランキング2026】 「アニメ化部門」など全5部門の結果を発表 『バスタード・ソードマン』『異世界おじさん』が 「おじさん部門」TOP3入り ～受賞35作品の全話無料＆無料話増量も実施",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCYUVIRm5WTlZrc0xUWFFoeVdoNzlxZzlkdzNjS1Y1ZWRjNDJpSGVpemoyVGVOeXpFaml2RzlKcjY3TGNCY091RlNFZFNHYWVYeUFWR1V3?oc=5",
+          "source": "Google News 漫画",
+          "sourceId": "gnews-manga",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-22T02:03:11.000Z",
+          "image": ""
+        }
+      ],
+      "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612211800-yh-008.jpg"
+    },
+    {
+      "key": "manga",
+      "label": "漫画",
+      "en": "MANGA",
+      "items": [
+        {
+          "title": "ドラマ「ノイジールームメイト」追加キャストに葉山侑樹＆樋之津琳太郎（コメントあり）",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01WGdVTmd4cjNVa2l2djJMRlhjNWxyc1AzaFJ5VGlncVJEc2N0eno5UVdOZEFRWWp4ZFQ5RE9XMXdFSHZOQVVIa2daRFI?oc=5",
+          "source": "Google News コミックナタリー",
+          "sourceId": "gnews-natalie-comic",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-21T23:00:00.000Z",
+          "image": ""
+        },
+        {
+          "title": "『NARUTO』新イラストにネット衝撃／漫画ワンピース エルバフ編完結へ【12／21よく読まれたアニメ＆ゲームニュース】",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBnV2pybTExWkhhMGg5d2E3Vl85cjd0N1JwZXdmNFdab2M1eWtlYWJQMTZvbE91alBGdGhOYUlwcTNWbW50bWY4aTZmTWNEREVW?oc=5",
+          "source": "Google News 漫画",
+          "sourceId": "gnews-manga",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-21T22:50:00.000Z",
+          "image": ""
+        },
+        {
+          "title": "舞台「ロックは淑女の嗜みでして」キービジュ公開 りりさらとビターガナッシュが対峙",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HblFVNVFkZXIzeUtWQnRQdU5WaW4tTXgwWGZVRHlkR0FoMGVBdFRJZ1B1Y0pvdS0yb25nNHlnWGNCZHVhWEQ4RlM3c2g?oc=5",
+          "source": "Google News コミックナタリー",
+          "sourceId": "gnews-natalie-comic",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-22T03:00:00.000Z",
+          "image": ""
+        },
+        {
+          "title": "【漫画】皮膚科では「効果なし」だった顔中のニキビ→婦人科の処方薬で完全消滅 長年悩んだ女性の転機",
+          "link": "https://magmix.jp/post/391472",
+          "source": "マグミクス",
+          "sourceId": "magmix",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-22T02:10:00.000Z",
+          "image": "https://magmix.jp/wp-content/uploads/2027/12/261001_pimple_00.jpg"
+        },
+        {
+          "title": "林士平が編集長を務める新漫画メディア「6B」始動 賀来ゆうじ、タカキツヨシら全11作品の新連載がスタート（リアルサウンド）",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kU1dwZXI4d3ZqX2kxRWpSMGtNcDVPZ29NQU9YTXl6d2psM3ZiUmYtWXRKd2dOanpGdlZXZ2lKVk9ZVEJHeE1ObjF1clN4Zmc5SS1RM3NxM3g4VktLNFRMSXJsa2pWVXBNS0FOT1BHd0xXVHYxTzVCN2ZLMEJFRVk?oc=5",
+          "source": "Google News 漫画",
+          "sourceId": "gnews-manga",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-21T06:30:02.000Z",
+          "image": ""
+        }
+      ],
+      "image": "https://magmix.jp/wp-content/uploads/2027/12/261001_pimple_00.jpg"
+    },
+    {
+      "key": "movie",
+      "label": "电影",
+      "en": "MOVIES",
+      "items": [
+        {
+          "title": "第79回カンヌ国際映画祭監督賞受賞 『ラ・ボラ・ネグラ 黒い玉』2027年4月9日公開決定",
+          "link": "https://realsound.jp/movie/2026/12/post-2622985.html",
+          "source": "Real Sound 映画部",
+          "sourceId": "realsound-movie",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-22T03:00:19.000Z",
+          "image": ""
+        },
+        {
+          "title": "『アンメット』続編、第1話の場面写真公開 “ミヤビ”杉咲花が脳外科医として現場復帰",
+          "link": "https://realsound.jp/movie/2026/12/post-2623636.html",
+          "source": "Real Sound 映画部",
+          "sourceId": "realsound-movie",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-22T03:30:32.000Z",
+          "image": "https://realsound.jp/wp-content/uploads/2026/12/20261222-unmet-07.jpeg"
+        },
+        {
+          "title": "佐々木希×渋谷凪咲『地獄の果てまで連れていく』映画化 ティザービジュアル＆特報映像も",
+          "link": "https://realsound.jp/movie/2026/12/post-2623639.html",
+          "source": "Real Sound 映画部",
+          "sourceId": "realsound-movie",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-22T02:20:57.000Z",
+          "image": "https://realsound.jp/wp-content/uploads/2026/12/20261222-jigokunohate-02-702x149.jpeg"
+        },
+        {
+          "title": "パク・ソジュン、ソン・ジュンギ、イ・ビョンホンらが続々登場！ディズニープラス 2027年配信の韓国コンテンツを一挙公開！最新ラインナップ映像も初解禁！",
+          "link": "https://www.cinemacafe.net/article/2026/12/22/115178.html",
+          "source": "シネマカフェ",
+          "sourceId": "cinemacafe",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-22T00:13:14.000Z",
+          "image": ""
+        },
+        {
+          "title": "キム‧ジフン×パク‧ジュヒョン主演のロマンティック‧コ メディ！韓国ドラマ『シゴル アモール』を1月4日よりU NEXTオリジナルとして日本初‧本国同時で独占見放題配信決定！",
+          "link": "https://www.cinemacafe.net/article/2026/12/21/115171.html",
+          "source": "シネマカフェ",
+          "sourceId": "cinemacafe",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-21T09:43:11.000Z",
+          "image": ""
+        }
+      ],
+      "image": "https://realsound.jp/wp-content/uploads/2026/12/20261222-unmet-07.jpeg"
+    },
+    {
+      "key": "music",
+      "label": "音乐",
+      "en": "MUSIC",
+      "items": [
+        {
+          "title": "NEXZ、日本1stフルアルバム『Do Do Do』リリース “ダンス”にフォーカスしたビジュアルも公開",
+          "link": "https://realsound.jp/2026/12/post-2623666.html",
+          "source": "Real Sound 音楽",
+          "sourceId": "realsound-music",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-22T02:57:43.000Z",
+          "image": "https://realsound.jp/wp-content/uploads/2026/12/20261222-nexz-99.jpeg"
+        },
+        {
+          "title": "アニメ『新こちら葛飾区⻲有公園前派出所』2027年4⽉よりフジテレビにて放送＆U-NEXT‧アニメタイムズにて先⾏配信！オープニング主題歌はALIに決定！",
+          "link": "https://www.lisani.jp/0000324749/",
+          "source": "リスアニ！",
+          "sourceId": "lisani",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-21T10:00:03.000Z",
+          "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612211800-yh-003.jpg"
+        },
+        {
+          "title": "M!LK、ショート動画で知ったアーティスト1位に！ 「好きすぎて滅！」を僅差で抑えた楽曲トップは？",
+          "link": "https://www.moviecollection.jp/news/319321/",
+          "source": "MOVIE Collection",
+          "sourceId": "moviecollection",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-22T03:07:29.000Z",
+          "image": "https://www.moviecollection.jp/wp/wp-content/uploads/2026/12/main-2.png"
+        },
+        {
+          "title": "Sergio Dias of Os Mutantes Announces Retirement After Atypical Parkinsonism Diagnosis: ‘Music Has Given Me a Beautiful Life’",
+          "link": "https://www.billboard.com/music/latin/sergio-dias-os-mutantes-retires-atypical-parkinsonism-1236411664/",
+          "source": "Billboard",
+          "sourceId": "billboard-us",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-22T00:01:12.000Z",
+          "image": ""
+        },
+        {
+          "title": "スキマスイッチ、世代も国境も越える音楽の求心力 あらゆる場所を“ホーム”に変えた2026年",
+          "link": "https://realsound.jp/2026/12/post-2605449.html",
+          "source": "Real Sound 音楽",
+          "sourceId": "realsound-music",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-22T03:00:02.000Z",
+          "image": "https://realsound.jp/wp-content/uploads/2026/12/20261216-sukima-99.jpeg"
+        }
+      ],
+      "image": "https://realsound.jp/wp-content/uploads/2026/12/20261222-nexz-99.jpeg"
+    }
+  ],
+  "birthdays": [
+    {
+      "name": "伏黒恵",
+      "work": "呪術廻戦",
+      "favourites": 17325
+    },
+    {
+      "name": "影山飛雄",
+      "work": "ハイキュー!!",
+      "favourites": 12494
+    },
+    {
+      "name": "オーロラ・栖夜・リース・カイミーン",
+      "work": "魔王城でおやすみ",
+      "favourites": 1808
+    }
+  ],
+  "stats": {
+    "sources": 37,
+    "sourcesOk": 31,
+    "fetched": 1655,
+    "accepted": 831,
+    "filtered": 824,
+    "heroImages": 5
+  }
+}
