@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T02:43:01.035Z",
+  "timezone": "Asia/Shanghai",
+  "sections": [
+    {
+      "key": "game",
+      "label": "游戏",
+      "en": "GAMES",
+      "items": [
+        {
+          "title": "体当たりとダンスで戦う「亜電」のSwitch版が発表。閉ざされた学園からの脱出を目指す続編「萌学亜電」の制作も決定",
+          "link": "https://www.4gamer.net/games/070/G107004/20261224037/",
+          "source": "4Gamer.net",
+          "sourceId": "4gamer",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-25T03:00:00.000Z",
+          "image": "https://www.4gamer.net/games/070/G107004/20261224037/SS/001.jpg"
+        },
+        {
+          "title": "かわいくて少し不穏なゴシック探索ADV「絶滅博物館でお茶会を」，体験版をSteamで公開。主人公と謎の少女が不思議な世界を巡る",
+          "link": "https://www.4gamer.net/games/035/G103501/20261225045/",
+          "source": "4Gamer.net",
+          "sourceId": "4gamer",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-25T10:42:22.000Z",
+          "image": ""
+        },
+        {
+          "title": "アニメ『ホタルの嫁入り』第2期が2027年に放送決定。1期最終回を迎えたばかりの、“愛が重すぎる殺し屋”と“余命わずかな令嬢”の恋を描く物語",
+          "link": "https://news.denfaminicogamer.jp/news/261226s",
+          "source": "電ファミニコゲーマー",
+          "sourceId": "denfami",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-25T15:00:23.000Z",
+          "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/5dd2cc52a6b6a46d56c655b23c342535-724x1024.jpg"
+        },
+        {
+          "title": "日本のインディーゲームをSteam特設ページで紹介。「JAPAN INDIE GAME 祭」に出展する発売済みの国産インディーゲームの募集がスタート",
+          "link": "https://www.4gamer.net/games/991/G999101/20261225071/",
+          "source": "4Gamer.net",
+          "sourceId": "4gamer",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-25T13:00:19.000Z",
+          "image": ""
+        },
+        {
+          "title": "仲間と一緒に地球をまるごと剥がす。インクリメンタルゲーム「Peel the Earth」，体験版をSteamで公開",
+          "link": "https://www.4gamer.net/games/070/G107006/20261224038/",
+          "source": "4Gamer.net",
+          "sourceId": "4gamer",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-24T11:23:38.000Z",
+          "image": ""
+        }
+      ],
+      "image": "https://www.4gamer.net/games/070/G107004/20261224037/SS/001.jpg"
+    },
+    {
+      "key": "anime",
+      "label": "动画",
+      "en": "ANIME",
+      "items": [
+        {
+          "title": "TVアニメ『転生したらスライムだった件』第4期第3クールティザービジュアル＆第5クールまでの放送情報解禁！",
+          "link": "https://www.lisani.jp/0000325027/",
+          "source": "リスアニ！",
+          "sourceId": "lisani",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-25T04:00:50.000Z",
+          "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612241800-yh-015.jpg"
+        },
+        {
+          "title": "TVアニメ化もされたハンバーガー作品「忍者と殺し屋のふたりぐらし」が完結（試し読みあり）",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9VMWktUURJZUFMN3ZlR0t4Y3dpV3FFMEpJZEZSRUxsMEk2ckt1V2dOTm1XU184bVE1TmxiY083SnVwNjJkNmNoYU1FLW8?oc=5",
+          "source": "Google News コミックナタリー",
+          "sourceId": "gnews-natalie-comic",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-25T03:45:00.000Z",
+          "image": ""
+        },
+        {
+          "title": "TVアニメ『彼⽅から』第2クール本PV第2弾解禁！オープニング主題歌はONE N' ONLY、エンディング主題歌はCROWN HEADが担当！",
+          "link": "https://www.lisani.jp/0000325096/",
+          "source": "リスアニ！",
+          "sourceId": "lisani",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-25T09:00:07.000Z",
+          "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612251800-yh-003.jpg"
+        },
+        {
+          "title": "スジ×イ・ジヌク『恋のあと、午前7時の朝食会』声優・内田真礼がナレーションする本予告解禁",
+          "link": "https://www.cinemacafe.net/article/2026/12/26/115315.html",
+          "source": "シネマカフェ",
+          "sourceId": "cinemacafe",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-25T22:00:03.000Z",
+          "image": "https://www.cinemacafe.net/imgs/ogp_f/859160.jpg"
+        },
+        {
+          "title": "A Certain Scientific Railgun Season 4's New Teaser Announces Title",
+          "link": "https://www.animenewsnetwork.com/daily-briefs/2026-12-25/a-certain-scientific-railgun-season-4-new-teaser-announces-title/.245230",
+          "source": "Anime News Network",
+          "sourceId": "ann",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-25T16:22:03.000Z",
+          "image": ""
+        }
+      ],
+      "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612241800-yh-015.jpg"
+    },
+    {
+      "key": "manga",
+      "label": "漫画",
+      "en": "MANGA",
+      "items": [
+        {
+          "title": "M!LK山中柔太朗の主演ドラマ「週刊連載Fの大罪」OP映像解禁、luvの楽曲「ink」音源も",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90YjNZNUFuWU9aRC1uS0Q2eXh6T09kN0htOTYxaks1YWllWEl2Y1JFeWNmeTFWcDlCb3l3RFU4ZEFmbXZXaktteGp2QQ?oc=5",
+          "source": "Google News コミックナタリー",
+          "sourceId": "gnews-natalie-comic",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-26T00:30:00.000Z",
+          "image": ""
+        },
+        {
+          "title": "「第11回コミック アース・スター 漫画大賞」結果発表 W受賞作含め3部門から計12作品が選出（リアルサウンド）",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKNV9laWh2bGZuVGVYbWpackZTdXVhRGJTdEFEbS1MVlNQS0FKbF9WMTBtQmloNEVYdGRUR0l4VU40dnNWdUhwcVhESnRpQURmdDduSDBTeTNHQUF6Z3pCRGdsSTdVcGxpUm16bWVIdFRlS3NaYlBITExiY25jaGM?oc=5",
+          "source": "Google News 漫画",
+          "sourceId": "gnews-manga",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-25T13:40:12.000Z",
+          "image": ""
+        },
+        {
+          "title": "講談社、世界の才能を“輸入” 初の海外漫画賞受賞作を発表 『マガジン』『アフタヌーン』など各編集部が大賞を選出 (KAI-YOU)",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONTVyLWxYVWZ1MDhyRnNZNlJkRnVuMFFUUFoxZGRPdkFZTkJnVzdMYkQ2eUtsd3dObWVCTzVQQWFXSjU0d096YV8zdmkwbGN4Wm5FTTdNbWo5UGlRRFBqd0NJSWtVSlJjcWJicFFNTE9ObjRZanpYY0lXbHliWWFqX2FkLWFNTnVXSWNpM2p3?oc=5",
+          "source": "Google News 漫画",
+          "sourceId": "gnews-manga",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-25T07:50:04.000Z",
+          "image": ""
+        },
+        {
+          "title": "女性向け恋愛ゲームに転生した“モブ令嬢”のファンタジーロマンス新連載、マンガUP！で",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE41Mk1ZYURWTTJFVEZDZVZiNGZ5WEo0OE9ZNGsyLWRNRnpuX1hIVmRmN3Y4Z1lMM2g3dTZvbEkwbGUyRmh4aHdRaUMzWFA?oc=5",
+          "source": "Google News コミックナタリー",
+          "sourceId": "gnews-natalie-comic",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-25T06:00:00.000Z",
+          "image": ""
+        },
+        {
+          "title": "「ムーちゃんと手をつないで」1年間の休載、4月号からは“リアルムー”描くマンガを掲載",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA4dEJNTFRLY21YSG94ZER0QVVKcGZSeWc0TzhfcmlmY0ZiczBPVmZwLU1wRXllTlc0YTQycW5pVFJXcFgwem5kUjRiVm0?oc=5",
+          "source": "Google News コミックナタリー",
+          "sourceId": "gnews-natalie-comic",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-25T06:18:00.000Z",
+          "image": ""
+        }
+      ],
+      "image": ""
+    },
+    {
+      "key": "movie",
+      "label": "电影",
+      "en": "MOVIES",
+      "items": [
+        {
+          "title": "Rick Du Brow, Longtime TV Columnist for UPI, Los Angeles Herald-Examiner and L.A. Times, Dies at 94",
+          "link": "https://variety.com/2026/tv/news/rick-du-brow-dead-tv-columnist-upi-la-times-herald-examiner-1236984437/",
+          "source": "Variety",
+          "sourceId": "variety",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-25T21:20:43.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/12/RickDuBrow.jpg"
+        },
+        {
+          "title": "“ディズニーの原点”が実写と2Dアニメで融合 ジョン・ファヴロー監督『オズワルド』予告編",
+          "link": "https://realsound.jp/movie/2026/12/post-2629709.html",
+          "source": "Real Sound 映画部",
+          "sourceId": "realsound-movie",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-26T02:30:47.000Z",
+          "image": ""
+        },
+        {
+          "title": "『ブラッサム』珠の恋愛遍歴に隠れた朝ドラの“王道” 歴代ヒロインとの意外な共通点",
+          "link": "https://realsound.jp/movie/2026/12/post-2629003.html",
+          "source": "Real Sound 映画部",
+          "sourceId": "realsound-movie",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-25T20:30:14.000Z",
+          "image": "https://realsound.jp/wp-content/uploads/2026/12/20261225-blussomkimata-04.jpeg"
+        },
+        {
+          "title": "河合優実＆岡田将生共演でNetflix新シリーズ、2028年配信 坂元裕二脚本×土井裕泰監督初タッグ",
+          "link": "https://www.cinemacafe.net/article/2026/12/26/115316.html",
+          "source": "シネマカフェ",
+          "sourceId": "cinemacafe",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-25T23:00:03.000Z",
+          "image": "https://www.cinemacafe.net/imgs/ogp_f/859193.jpg"
+        },
+        {
+          "title": "アニメ『とある科学の超電磁砲』第4期、御坂美琴や白井黒子らおなじみの4人が登場する特報映像が公開！タイトルが『とある科学の超電磁砲F』に決定",
+          "link": "https://news.denfaminicogamer.jp/news/2612263z",
+          "source": "電ファミニコゲーマー",
+          "sourceId": "denfami",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-25T16:00:07.000Z",
+          "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/f08cef1d4069b8dcaea066f1ae6d551d-404x1024.jpg"
+        }
+      ],
+      "image": "https://variety.com/wp-content/uploads/2026/12/RickDuBrow.jpg"
+    },
+    {
+      "key": "music",
+      "label": "音乐",
+      "en": "MUSIC",
+      "items": [
+        {
+          "title": "Sou、自身初となるアニソンRemixアルバム『Re:MIX JUICE』3月10日発売決定！",
+          "link": "https://www.lisani.jp/0000325122/",
+          "source": "リスアニ！",
+          "sourceId": "lisani",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-25T23:00:30.000Z",
+          "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612251800-yh-011.jpg"
+        },
+        {
+          "title": "2026年も米津玄師は強かった！「IRIS OUT」年間19冠、『薬屋のひとりごと』主題歌はオリコン史上初の10年連続1位 締めくりは特番で？",
+          "link": "https://animeanime.jp/article/2026/12/24/105936.html",
+          "source": "アニメ！アニメ！",
+          "sourceId": "animeanime",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-24T10:02:32.000Z",
+          "image": "https://animeanime.jp/imgs/ogp_f/972720.jpg"
+        },
+        {
+          "title": "Liyuu、2027年2月24日発売のミニアルバム『Milky Way』新アーティスト写真・ジャケット写真・収録詳細を一挙解禁！",
+          "link": "https://www.lisani.jp/0000325108/",
+          "source": "リスアニ！",
+          "sourceId": "lisani",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-25T11:00:16.000Z",
+          "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612251800-yh-005.jpg"
+        },
+        {
+          "title": "『第59回 オリコン年間ランキング』音楽ソフトランキング発表 Snow Manが3年連続1位獲得",
+          "link": "https://realsound.jp/2026/12/post-2629308.html",
+          "source": "Real Sound 音楽",
+          "sourceId": "realsound-music",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-25T19:00:14.000Z",
+          "image": "https://realsound.jp/wp-content/uploads/2026/12/20261225-snowman-02.jpeg"
+        },
+        {
+          "title": "中止されたホロライブ・宝鐘マリン「ガンダムF91」同時視聴、ガンダム公式が謝罪「弊社の不手際」ー12月27日にリベンジ配信へ",
+          "link": "https://www.inside-games.jp/article/2026/12/25/193341.html",
+          "source": "INSIDE",
+          "sourceId": "inside",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-25T07:00:03.000Z",
+          "image": ""
+        }
+      ],
+      "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612251800-yh-011.jpg"
+    }
+  ],
+  "birthdays": [
+    {
+      "name": "相生祐子",
+      "work": "日常",
+      "favourites": 1803
+    },
+    {
+      "name": "オズ・ベザリウス",
+      "work": "パンドラハーツ",
+      "favourites": 1671
+    },
+    {
+      "name": "影片みか",
+      "work": "あんさんぶるスターズ！",
+      "favourites": 463
+    }
+  ],
+  "stats": {
+    "sources": 37,
+    "sourcesOk": 31,
+    "fetched": 1561,
+    "accepted": 805,
+    "filtered": 756,
+    "heroImages": 4
+  }
+}
