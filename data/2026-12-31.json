@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T03:20:25.533Z",
+  "timezone": "Asia/Shanghai",
+  "sections": [
+    {
+      "key": "game",
+      "label": "游戏",
+      "en": "GAMES",
+      "items": [
+        {
+          "title": "『モンハン』ジンオウガとスズキのコラボ車が制作決定！コラボ車総選挙で1位となった「クロスビー×ジンオウガ」の組み合わせ",
+          "link": "https://news.denfaminicogamer.jp/news/261229l",
+          "source": "電ファミニコゲーマー",
+          "sourceId": "denfami",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-29T05:13:27.000Z",
+          "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Hap6NY5asAEO0B9-1024x576.jpg"
+        },
+        {
+          "title": "PlayStation Plus Monthly Games lineup for January 2027 announced",
+          "link": "https://www.gematsu.com/2026/12/playstation-plus-monthly-games-lineup-for-january-2027-announced",
+          "source": "Gematsu",
+          "sourceId": "gematsu",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-30T16:42:10.000Z",
+          "image": "https://www.gematsu.com/wp-content/uploads/2026/12/PS-Plus_12-30-26.jpg"
+        },
+        {
+          "title": "Professor Layton And The New World Of Steam Update Announced For Switch 1 & 2, Here Are The Patch Notes",
+          "link": "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-announced-for-switch-1-and-2-here-are-the-patch-notes",
+          "source": "Nintendo Life",
+          "sourceId": "nintendolife",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-30T02:00:00.000Z",
+          "image": "https://images.nintendolife.com/732f1de24428e/large.jpg"
+        },
+        {
+          "title": "「ダレカレ」「Finding Polka」「シュレディンガーズ・コール」「Öoo」。2026年，海外のアワードで評価された日本のインディーゲームを振り返る",
+          "link": "https://www.4gamer.net/games/648/G064898/20261225002/",
+          "source": "4Gamer.net",
+          "sourceId": "4gamer",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-31T03:00:00.000Z",
+          "image": "https://www.4gamer.net/games/648/G064898/20261225002/SS/027.jpg"
+        },
+        {
+          "title": "Nintendo Reveals Japan's Most-Downloaded Switch 2 Games In 2026",
+          "link": "https://www.nintendolife.com/news/2026/12/nintendo-reveals-japans-most-downloaded-switch-2-games-in-2026",
+          "source": "Nintendo Life",
+          "sourceId": "nintendolife",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-29T04:00:00.000Z",
+          "image": "https://images.nintendolife.com/4e25f426968e1/large.jpg"
+        }
+      ],
+      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Hap6NY5asAEO0B9-1024x576.jpg"
+    },
+    {
+      "key": "anime",
+      "label": "动画",
+      "en": "ANIME",
+      "items": [
+        {
+          "title": "TVアニメ『アオのハコ』Season3 制作決定！Season3制作決定ビジュアル＆PV公開!!",
+          "link": "https://www.lisani.jp/0000325389/",
+          "source": "リスアニ！",
+          "sourceId": "lisani",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-30T23:00:44.000Z",
+          "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612301800-yh-012.jpg"
+        },
+        {
+          "title": "2026年秋アニメで一番良かった作品は？ 3位「氷の城壁」、2位「薬屋のひとりごと」、1位は…10年ぶりの続編に「毎話目が離せなかった！」",
+          "link": "https://animeanime.jp/article/2026/12/30/106074.html",
+          "source": "アニメ！アニメ！",
+          "sourceId": "animeanime",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-30T03:15:03.000Z",
+          "image": "https://animeanime.jp/imgs/ogp_f/973902.jpg"
+        },
+        {
+          "title": "TVアニメ『転生したら剣でした』第三期制作決定！第三期制作決定イラスト＆制作決定CMを公開！",
+          "link": "https://www.lisani.jp/0000325367/",
+          "source": "リスアニ！",
+          "sourceId": "lisani",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-30T10:00:37.000Z",
+          "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612301800-yh-002.jpg"
+        },
+        {
+          "title": "TVアニメ『恋せよまやかし天使ども』2027年4月より放送決定！録りおろしボイス公開！",
+          "link": "https://www.lisani.jp/0000325364/",
+          "source": "リスアニ！",
+          "sourceId": "lisani",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-30T09:00:54.000Z",
+          "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612301800-YH-001.jpg"
+        },
+        {
+          "title": "グリッドマンシリーズ完全新作アニメーションプロジェクト「NEXT GRIDMAN PROJECT」始動！コンセプトビジュアル＆制作決定PV公開！",
+          "link": "https://www.lisani.jp/0000325275/",
+          "source": "リスアニ！",
+          "sourceId": "lisani",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-29T11:00:28.000Z",
+          "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612281800-yh-004.png"
+        }
+      ],
+      "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612301800-yh-012.jpg"
+    },
+    {
+      "key": "manga",
+      "label": "漫画",
+      "en": "MANGA",
+      "items": [
+        {
+          "title": "漫画家・つのだじろうさん死去、90歳 咽頭がんのため コミックス・ウェーブ・フィルムが発表 オカルト漫画の第一人者",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lUWVYTDBuRjc4SC05QzQ3ekQ5NGpvQlRMUEtmam5LZ3JyZFplazBkaTZkZFBQWldtZ3dybG1CNFk2cVlhMGxyNXZVNF8wZzRKeC1kMXBsTF9KVFo4dWc?oc=5",
+          "source": "Google News 漫画",
+          "sourceId": "gnews-manga",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-30T18:26:31.000Z",
+          "image": ""
+        },
+        {
+          "title": "漫画家の近藤和久さん死去 『ジオンの再興』シリーズなどガンダム漫画執筆",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43UjQ5aFBsM2NDVmJtUEVqX0xDVXJDeUNUZ1I2YS1iS25PUHhrTVZORXpBZVJYZ2lnTVNZSFpiWHhrV2V4Zlg0YTk0X3NGWGtacVViUGZUdjZFRFllSmE5RFk0TEk2TkF6SHpTaA?oc=5",
+          "source": "Google News 漫画",
+          "sourceId": "gnews-manga",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-31T00:37:59.000Z",
+          "image": ""
+        },
+        {
+          "title": "娘が亡くなったのに、笑顔を浮かべる両親。違和感を覚えるが何もできない看護師は、無力な自分に号泣…／ナース漫画",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xTmFSNG84VlRLdjZzTGcxdnVVbmxlXzhpSWtfbEZ3Y1lQX2FhaC11eWFxczFnWVlsZTlodTFWODZNbUdqSFlIaDBqR0ZTUUUzWEs4OUFB0gFbQVVfeXFMUE5NZFFXM1NtUHprbFcyR0VZUmZVaWk5czNQeldIdTd1cy1BNTRnNU1uaC1JSkJZcWF0QjJOQWhSNFFHT0drVDg0Y1BCUzJNazF2aHYyT213N1lEWQ?oc=5",
+          "source": "Google News 漫画",
+          "sourceId": "gnews-manga",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-30T23:29:00.000Z",
+          "image": ""
+        },
+        {
+          "title": "漫画家の毛塚了一郎さん死去 36歳 レコード漫画『音盤紀行』で音楽好きからも注目",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uZUkzdFFoMlFWVE1udGlma1NqbVd0SHBGbTRJSnN4Y3Etc0pCR1k1cENaS0lWdFNZNkJuekI2bWlfenIzMUZlZ3dkMV95Z3FVbU5aU2xfcnY2VnJ1WXc?oc=5",
+          "source": "Google News 漫画",
+          "sourceId": "gnews-manga",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-30T15:46:09.000Z",
+          "image": ""
+        },
+        {
+          "title": "【オトナ婚活漫画】親が亡くなり一気に孤独に…婚活力ゼロでも70歳で結婚できる？",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2b2tSMjd4QVRMMkgyWUF3UTFVaGI0QVhVWmVwZ1R1Wjl3U2lIZEdWaTA2Und4bzJqYlllemF1WnBNVGdydjdUMGRBTmJTQ2s?oc=5",
+          "source": "Google News 漫画",
+          "sourceId": "gnews-manga",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-30T22:21:28.000Z",
+          "image": ""
+        }
+      ],
+      "image": ""
+    },
+    {
+      "key": "movie",
+      "label": "电影",
+      "en": "MOVIES",
+      "items": [
+        {
+          "title": "“ウメハラ”初の単独長編ドキュメンタリー映画『ReBEAST』が公開延期。2027年1月29日から「2027年公開予定」に変更",
+          "link": "https://news.denfaminicogamer.jp/news/261230q",
+          "source": "電ファミニコゲーマー",
+          "sourceId": "denfami",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-30T14:49:43.000Z",
+          "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/sub2-104-1024x684.jpg"
+        },
+        {
+          "title": "追悼／日本編 長谷川和彦、岸惠子、倉本聰、美輪明宏ら、2026年に逝去した日本映画界のレジェンドたち",
+          "link": "https://www.moviecollection.jp/news/323667/",
+          "source": "MOVIE Collection",
+          "sourceId": "moviecollection",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-30T03:06:08.000Z",
+          "image": "https://www.moviecollection.jp/wp/wp-content/uploads/2026/12/sub4-8-888x500.jpg?tw_img_top"
+        },
+        {
+          "title": "Peter Walker, Marlboro Man and Actor in Film, Television and Broadway, Dies at 99",
+          "link": "https://www.hollywoodreporter.com/tv/tv-news/peter-walker-dead-marlboro-man-broadway-twilight-zone-1236787665/",
+          "source": "Hollywood Reporter",
+          "sourceId": "thr",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-31T00:09:05.000Z",
+          "image": ""
+        },
+        {
+          "title": "リアルサウンド映画部ドラマ大賞",
+          "link": "https://realsound.jp/movie/2026/12/post-2628176.html",
+          "source": "Real Sound 映画部",
+          "sourceId": "realsound-movie",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-30T11:00:53.000Z",
+          "image": ""
+        },
+        {
+          "title": "Netflix’s Bills-Broncos Christmas Day Game Scores Record 36 Million U.S. Viewers",
+          "link": "https://variety.com/2026/tv/news/bills-broncos-christmas-game-netflix-viewership-record-1236986544/",
+          "source": "Variety",
+          "sourceId": "variety",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-30T22:40:00.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2311715149.jpg"
+        }
+      ],
+      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/sub2-104-1024x684.jpg"
+    },
+    {
+      "key": "music",
+      "label": "音乐",
+      "en": "MUSIC",
+      "items": [
+        {
+          "title": "Northern Soul legend and Wigan Casino DJ Russ Winstanley dies aged 74: “The heart of the casino”",
+          "link": "https://www.nme.com/news/music/northern-soul-wigan-casino-dj-russ-winstanley-dies-aged-74-3980038",
+          "source": "NME",
+          "sourceId": "nme",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-30T12:17:44.000Z",
+          "image": "https://www.nme.com/wp-content/uploads/2024/09/NME-news-breaking-1.jpg"
+        },
+        {
+          "title": "CLAN QUEEN、TVアニメ『PSYREN -サイレン-』とOPテーマ「WARNING!!」のコラボMVが公開！",
+          "link": "https://www.lisani.jp/0000325294/",
+          "source": "リスアニ！",
+          "sourceId": "lisani",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-30T04:00:35.000Z",
+          "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612281800-yh-016-1.jpg"
+        },
+        {
+          "title": "羊文学×夏目真悟×マッドハウス！映画『ghost／夜の果て』シングルCD「life / Sugar」描き下ろしジャケット＆封入ポスター解禁！",
+          "link": "https://www.lisani.jp/0000325284/",
+          "source": "リスアニ！",
+          "sourceId": "lisani",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-29T23:00:48.000Z",
+          "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612281800-yh-006-1.jpg"
+        },
+        {
+          "title": "Toi Toi Toi、2周年ライブをSpotify O-EASTで5月に開催 初の東名阪ツアーファイナル公演にて発表",
+          "link": "https://realsound.jp/2026/12/post-2633069.html",
+          "source": "Real Sound 音楽",
+          "sourceId": "realsound-music",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-31T02:48:58.000Z",
+          "image": "https://realsound.jp/wp-content/uploads/2026/12/20261231-toitoitoi-99.jpg"
+        },
+        {
+          "title": "Travis Kelce Reveals the ‘Sweet’ Gifts He & Taylor Swift Got From Family on Their First Christmas As a Married Couple",
+          "link": "https://www.billboard.com/music/music-news/travis-kelce-taylor-swift-gifts-first-christmas-married-1236414990/",
+          "source": "Billboard",
+          "sourceId": "billboard-us",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-30T18:05:51.000Z",
+          "image": "https://www.billboard.com/wp-content/uploads/2026/12/2311123551-e1797952661811.jpg?w=237&h=147&crop=1"
+        }
+      ],
+      "image": "https://www.nme.com/wp-content/uploads/2024/09/NME-news-breaking-1.jpg"
+    }
+  ],
+  "birthdays": [
+    {
+      "name": "猫猫",
+      "work": "薬屋のひとりごと",
+      "favourites": 22587
+    },
+    {
+      "name": "浦原喜助",
+      "work": "BLEACH",
+      "favourites": 8355
+    },
+    {
+      "name": "伏黒甚爾",
+      "work": "呪術廻戦 第2期",
+      "favourites": 7681
+    }
+  ],
+  "stats": {
+    "sources": 37,
+    "sourcesOk": 30,
+    "fetched": 1301,
+    "accepted": 593,
+    "filtered": 708,
+    "heroImages": 4
+  }
+}
