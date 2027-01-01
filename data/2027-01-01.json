@@ -1,0 +1,322 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T03:28:02.763Z",
+  "timezone": "Asia/Shanghai",
+  "sections": [
+    {
+      "key": "game",
+      "label": "游戏",
+      "en": "GAMES",
+      "items": [
+        {
+          "title": "Steamフェスやインディーイベントのスケジュールを今から押さえよう！ 2027年上半期ゲームイベントカレンダー",
+          "link": "https://www.4gamer.net/games/038/G003821/20261216052/",
+          "source": "4Gamer.net",
+          "sourceId": "4gamer",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2027-01-01T01:00:00.000Z",
+          "image": "https://www.4gamer.net/games/038/G003821/20261216052/SS/033.jpg"
+        },
+        {
+          "title": "4Gamerの1年を振り返る，Annual 4Gamer 2026。ポケモンと犬を抑えて，ムズカシイ横文字博士になれるゲームデバイスの用語解説が第1位！",
+          "link": "https://www.4gamer.net/games/040/G004099/20261227004/",
+          "source": "4Gamer.net",
+          "sourceId": "4gamer",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-31T06:00:00.000Z",
+          "image": ""
+        },
+        {
+          "title": "中国の仙人伝説をテーマにしたローグライトARPG『一紙登仙』Steamストアページが公開。平面の景色を奥行きのある切り絵の世界に切り替え、父の足跡をたどる旅に出る",
+          "link": "https://news.denfaminicogamer.jp/news/270101a",
+          "source": "電ファミニコゲーマー",
+          "sourceId": "denfami",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2027-01-01T03:00:53.000Z",
+          "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Paper_Ascension_7_town-1024x576.jpg"
+        },
+        {
+          "title": "PlayStation Plus Monthly Games lineup for January 2027 announced",
+          "link": "https://www.gematsu.com/2026/12/playstation-plus-monthly-games-lineup-for-january-2027-announced",
+          "source": "Gematsu",
+          "sourceId": "gematsu",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-30T16:42:10.000Z",
+          "image": "https://www.gematsu.com/wp-content/uploads/2026/12/PS-Plus_12-30-26.jpg"
+        },
+        {
+          "title": "Fate/Extra Record Game Unveils Opening Sequence, Theme Song",
+          "link": "https://www.animenewsnetwork.com/news/2026-12-31/fate-extra-record-game-unveils-opening-sequence-theme-song/.245359",
+          "source": "Anime News Network",
+          "sourceId": "ann",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-31T14:45:36.000Z",
+          "image": ""
+        }
+      ],
+      "image": "https://www.4gamer.net/games/038/G003821/20261216052/SS/033.jpg"
+    },
+    {
+      "key": "anime",
+      "label": "动画",
+      "en": "ANIME",
+      "items": [
+        {
+          "title": "『Fate/EXTRA Record』オープニング映像が公開！『FGO』藤丸立香とのコラボアニメ「岸波白野はわからせたい」も配信決定",
+          "link": "https://www.inside-games.jp/article/2026/12/31/193569.html",
+          "source": "INSIDE",
+          "sourceId": "inside",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-31T13:35:02.000Z",
+          "image": "https://www.inside-games.jp/imgs/ogp_f/1827710.jpg"
+        },
+        {
+          "title": "TVアニメ『魔のものたちは企てる』待望のアニメ化！ティザーPV公開＆2027年4月TVアニメ放送決定！",
+          "link": "https://www.lisani.jp/0000325409/",
+          "source": "リスアニ！",
+          "sourceId": "lisani",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-31T11:00:08.000Z",
+          "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612311800-yh-006.jpg"
+        },
+        {
+          "title": "TVアニメ『アオのハコ』Season3 制作決定！Season3制作決定ビジュアル＆PV公開!!",
+          "link": "https://www.lisani.jp/0000325389/",
+          "source": "リスアニ！",
+          "sourceId": "lisani",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-30T23:00:44.000Z",
+          "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612301800-yh-012.jpg"
+        },
+        {
+          "title": "comicoの人気WEBTOON『死神さんは余命半年』、2027年4月よりカンテレにてTVアニメ化決定！",
+          "link": "https://www.lisani.jp/0000325394/",
+          "source": "リスアニ！",
+          "sourceId": "lisani",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-31T04:00:41.000Z",
+          "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612311800-yh-001.jpg"
+        },
+        {
+          "title": "初詣に一緒に行きたい男性キャラは？ 3位「呪術廻戦」五条悟、2位「ワンピース」ルフィ、1位はお賽銭すら出し渋りそうな… ＜27年版＞",
+          "link": "http://animeanime.jp/article/2027/01/01/106116.html",
+          "source": "アニメ！アニメ！",
+          "sourceId": "animeanime",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2027-01-01T02:30:03.000Z",
+          "image": ""
+        }
+      ],
+      "image": "https://www.inside-games.jp/imgs/ogp_f/1827710.jpg"
+    },
+    {
+      "key": "manga",
+      "label": "漫画",
+      "en": "MANGA",
+      "items": [
+        {
+          "title": "山岸凉子が2026年度朝日賞を受賞、マンガ表現の革新と深化に貢献",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9rUFZtN05wSmo2NjYtMjV6MVRUQjg0aER2OW14azRkaDRSbjVfUHJZTFJuTzI3empHTWx5YUt5dk5tNnFaZG5HUGJ5dEU?oc=5",
+          "source": "Google News コミックナタリー",
+          "sourceId": "gnews-natalie-comic",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2027-01-01T01:30:00.000Z",
+          "image": ""
+        },
+        {
+          "title": "「100万の命の上に俺は立っている」ワケあり版のキービジュアル。(c)山川直輝・奈央晃徳・講談社／100万の命の上に俺は立っている製作委員会 協力：いらすとや [画像・動画ギャラリー 1/39]",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc3dDd2w4OXdIUXVfYk8xa25HaW1hQVZBcktHbU5XNzlyb05iNVoxTjQtSVFENmZiUG9xSVVKRi1IX3FHT1MzdlNnNEs3OVNhaUtSbUlRWnJ0YjVhU0l0bVpDdWI0RURoa013TUpDbzBmZzIyLURsMkRDQ05NYzZqazk4YzEyMFh5?oc=5",
+          "source": "Google News コミックナタリー",
+          "sourceId": "gnews-natalie-comic",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-31T11:59:28.000Z",
+          "image": ""
+        },
+        {
+          "title": "1967年「漫画アクション」掲載から2027年で60年！！“『ルパン三世』原作誕生60周年ロゴ”を解禁！",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RaTYzajJpTjBrWlZDcjhVeDd4cHp6V2YxMlB0QVA5YlV1VUFGQVI2MmFESWlySmlQelk4Zm1jMzQ5MVdvV1JHSThEclpkU1JqcVpuMjJRelNaZDJic1ln?oc=5",
+          "source": "Google News 漫画",
+          "sourceId": "gnews-manga",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2027-01-01T01:02:25.000Z",
+          "image": ""
+        },
+        {
+          "title": "漫画家・秋元奈美さん、外耳道がんのため死去 享年58 ハーレクイン編集部が追悼「いつも新しい感動をいただきました」【コメント全文】",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoSEhBX3N6OXVfUDZWQlVWd1RDR1B6dGUyRWxMWVgyWnhHMHBnbzJobEhQTDUzNk1pRzM4LXNsekdiajB6SFBSbWJ4UUpfN2tMeEZVanYxbnFiSzVDdGc?oc=5",
+          "source": "Google News 漫画",
+          "sourceId": "gnews-manga",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-31T07:32:54.000Z",
+          "image": ""
+        },
+        {
+          "title": "『銀河特急 ミルキー☆サブウェイ』舞台化が決定、2027年3月30日より上演！コミカライズ版は2027年春より新章が公開",
+          "link": "https://news.denfaminicogamer.jp/news/270101b",
+          "source": "電ファミニコゲーマー",
+          "sourceId": "denfami",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2027-01-01T01:10:42.000Z",
+          "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2027/01/sub5.jpg"
+        }
+      ],
+      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2027/01/sub5.jpg"
+    },
+    {
+      "key": "movie",
+      "label": "电影",
+      "en": "MOVIES",
+      "items": [
+        {
+          "title": "実写『シティーハンター2』4月10日配信決定 初ビジュアルで「水色ジャケット」ついに解禁",
+          "link": "https://magmix.jp/post/393183",
+          "source": "マグミクス",
+          "sourceId": "magmix",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-31T22:00:00.000Z",
+          "image": "https://magmix.jp/wp-content/uploads/2027/12/270101-ch2-00.jpg"
+        },
+        {
+          "title": "漫画『SAKAMOTO DAYS』完結、連載6年に幕 目黒蓮主演で実写映画化された人気作",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FTm5PS0hoWkJhendYck9hT3J0Z1dpN3Q1SHh4RURIb20tWUxhbTFiRkZMNXJCYUd3aDFWaXZCaEd1RXBvWkM3cHE5TTNGaU1PbFNhM1BRcENDZXdqTWt4UVUtOE93S1A4OTNwRVRLcw?oc=5",
+          "source": "Google News 漫画",
+          "sourceId": "gnews-manga",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-31T16:27:08.000Z",
+          "image": ""
+        },
+        {
+          "title": "Los Lobos Co-Founder Louis Pérez Dies at 73",
+          "link": "https://variety.com/2026/music/obituaries-people-news/los-lobos-louis-perez-dead-1236987295/",
+          "source": "Variety",
+          "sourceId": "variety",
+          "lang": "en",
+          "kind": "news",
+          "date": "2027-01-01T00:45:33.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-933485554-e1798764298369.jpg"
+        },
+        {
+          "title": "“ウメハラ”初の単独長編ドキュメンタリー映画『ReBEAST』が公開延期。2027年1月29日から「2027年公開予定」に変更",
+          "link": "https://news.denfaminicogamer.jp/news/261230q",
+          "source": "電ファミニコゲーマー",
+          "sourceId": "denfami",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-30T14:49:43.000Z",
+          "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/sub2-104-1024x684.jpg"
+        },
+        {
+          "title": "女優が相次いで転倒、トロフィー不足…韓国の演技大賞で起きたハプニング",
+          "link": "https://www.cinemacafe.net/article/2027/01/01/115440.html",
+          "source": "シネマカフェ",
+          "sourceId": "cinemacafe",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2027-01-01T03:13:13.000Z",
+          "image": "https://www.cinemacafe.net/imgs/ogp_f/860286.png"
+        }
+      ],
+      "image": "https://magmix.jp/wp-content/uploads/2027/12/270101-ch2-00.jpg"
+    },
+    {
+      "key": "music",
+      "label": "音乐",
+      "en": "MUSIC",
+      "items": [
+        {
+          "title": "CHiCO with HoneyWorks、TVアニメ『真・侍伝 YAIBA』第2期OPテーマ「CHASE!」ジャケットビジュアルを公開！",
+          "link": "https://www.lisani.jp/0000325419/",
+          "source": "リスアニ！",
+          "sourceId": "lisani",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-31T23:00:17.000Z",
+          "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612311800-yh-009.jpg"
+        },
+        {
+          "title": "Lainey Wilson Announces New Album ‘Golden West’ & Single ‘Ride All Night’ Ahead of New Year’s Eve Performance",
+          "link": "https://www.billboard.com/music/country/lainey-wilson-ride-all-night-golden-west-album-release-date-1236415841/",
+          "source": "Billboard",
+          "sourceId": "billboard-us",
+          "lang": "en",
+          "kind": "news",
+          "date": "2027-01-01T02:11:01.000Z",
+          "image": "https://www.billboard.com/wp-content/uploads/2026/12/How-to-Watch-Dick-Clarks-New-Years-Rockin-Eve-for-Free-Online.png?w=237&h=147&crop=1"
+        },
+        {
+          "title": "Lana Del Rey Announces Double Album Release in April",
+          "link": "https://www.hollywoodreporter.com/music/music-news/lana-del-rey-double-album-release-april-stove-youve-got-friend-1236788041/",
+          "source": "Hollywood Reporter",
+          "sourceId": "thr",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-31T21:43:42.000Z",
+          "image": ""
+        },
+        {
+          "title": "Lana Del Rey Announces New Albums Stove and You’ve Got a Friend",
+          "link": "https://pitchfork.com/story/lana-del-rey-announces-new-albums-stove-and-youve-got-a-friend/",
+          "source": "Pitchfork",
+          "sourceId": "pitchfork",
+          "lang": "en",
+          "kind": "news",
+          "date": "2026-12-31T18:17:27.000Z",
+          "image": "https://media.pitchfork.com/photos/6b36d21b8e9ae2716b3baa28/master/pass/20250111_CG_LDR_ALBUM_COVER_03_0217_edit.jpg"
+        },
+        {
+          "title": "桑田佳祐、新春メッセージ公開 全38曲で構成された『桑田佳祐 MUSIC VIDEO STATION』もオープン",
+          "link": "https://realsound.jp/2027/01/post-2633116.html",
+          "source": "Real Sound 音楽",
+          "sourceId": "realsound-music",
+          "lang": "ja",
+          "kind": "news",
+          "date": "2026-12-31T21:00:20.000Z",
+          "image": "https://realsound.jp/wp-content/uploads/2026/12/20261231-kuwatakeisuke-99.jpg"
+        }
+      ],
+      "image": "https://www.lisani.jp/admin/wp-content/uploads/2026/12/2612311800-yh-009.jpg"
+    }
+  ],
+  "birthdays": [
+    {
+      "name": "四宮かぐや",
+      "work": "かぐや様は告らせたい～天才たちの恋愛頭脳戦～",
+      "favourites": 20456
+    },
+    {
+      "name": "ポートガス・D・エース",
+      "work": "ONE PIECE",
+      "favourites": 9036
+    },
+    {
+      "name": "四楓院夜一",
+      "work": "BLEACH",
+      "favourites": 7041
+    }
+  ],
+  "stats": {
+    "sources": 37,
+    "sourcesOk": 31,
+    "fetched": 1371,
+    "accepted": 677,
+    "filtered": 694,
+    "heroImages": 5
+  }
+}
